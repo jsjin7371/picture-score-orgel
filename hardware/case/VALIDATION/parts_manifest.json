@@ -1,0 +1,938 @@
+[
+  {
+    "source_solid": 6,
+    "description_ko": "하부 바닥 / 뒤왼쪽",
+    "group": "P01",
+    "part": "P01_BL",
+    "quantity": 1,
+    "print_size_mm": [
+      79.0,
+      78.0,
+      33.3
+    ],
+    "assembly_bbox_mm": [
+      -75.0,
+      -18.0,
+      0.0,
+      4.0,
+      60.0,
+      33.3
+    ],
+    "volume_mm3": 34338.33607032818,
+    "print_rotations_axis_degrees": [],
+    "print_translation_mm": [
+      75.0,
+      18.0,
+      -0.0
+    ],
+    "cad_valid": true,
+    "cad_solids": 1
+  },
+  {
+    "source_solid": 6,
+    "description_ko": "하부 바닥 / 뒤오른쪽",
+    "group": "P01",
+    "part": "P01_BR",
+    "quantity": 1,
+    "print_size_mm": [
+      75.0,
+      78.0,
+      33.3
+    ],
+    "assembly_bbox_mm": [
+      0.0,
+      -18.0,
+      0.0,
+      75.0,
+      60.0,
+      33.3
+    ],
+    "volume_mm3": 33953.61508632796,
+    "print_rotations_axis_degrees": [],
+    "print_translation_mm": [
+      -0.0,
+      18.0,
+      -0.0
+    ],
+    "cad_valid": true,
+    "cad_solids": 1
+  },
+  {
+    "source_solid": 6,
+    "description_ko": "하부 바닥 / 앞왼쪽",
+    "group": "P01",
+    "part": "P01_FL",
+    "quantity": 1,
+    "print_size_mm": [
+      79.0,
+      46.0,
+      33.3
+    ],
+    "assembly_bbox_mm": [
+      -75.0,
+      -60.0,
+      0.0,
+      4.0,
+      -14.0,
+      33.3
+    ],
+    "volume_mm3": 21170.27562232712,
+    "print_rotations_axis_degrees": [],
+    "print_translation_mm": [
+      75.0,
+      60.0,
+      -0.0
+    ],
+    "cad_valid": true,
+    "cad_solids": 1
+  },
+  {
+    "source_solid": 6,
+    "description_ko": "하부 바닥 / 앞오른쪽",
+    "group": "P01",
+    "part": "P01_FR",
+    "quantity": 1,
+    "print_size_mm": [
+      75.0,
+      46.0,
+      33.3
+    ],
+    "assembly_bbox_mm": [
+      0.0,
+      -60.0,
+      0.0,
+      75.0,
+      -14.0,
+      33.3
+    ],
+    "volume_mm3": 20852.68189432782,
+    "print_rotations_axis_degrees": [],
+    "print_translation_mm": [
+      -0.0,
+      60.0,
+      -0.0
+    ],
+    "cad_valid": true,
+    "cad_solids": 1
+  },
+  {
+    "source_solid": 7,
+    "description_ko": "상부 몸통 / 뒤왼쪽",
+    "group": "P02_BODY",
+    "part": "P02_BODY_BL",
+    "quantity": 1,
+    "print_size_mm": [
+      79.0,
+      78.0,
+      87.8
+    ],
+    "assembly_bbox_mm": [
+      -75.0,
+      -18.0,
+      30.2,
+      4.0,
+      60.0,
+      118.0
+    ],
+    "volume_mm3": 30669.668870818306,
+    "print_rotations_axis_degrees": [],
+    "print_translation_mm": [
+      75.0,
+      18.0,
+      -30.2
+    ],
+    "cad_valid": true,
+    "cad_solids": 1,
+    "modification_ko": "뒤쪽 벽에 Ø16 mm 배선 관통 구멍 1개, 안팎 C0.6 모따기 추가",
+    "cable_hole": {
+      "minimum_clear_diameter_mm": 16.0,
+      "mouth_diameter_mm": 17.2,
+      "chamfer_mm": 0.6,
+      "chamfer_angle_degrees": 45,
+      "center_at_outer_face_assembly_mm": [
+        -48.0,
+        60.0,
+        55.0
+      ],
+      "axis_assembly": [
+        0,
+        1,
+        0
+      ],
+      "wall_inner_outer_y_mm": [
+        57.6,
+        60.0
+      ],
+      "center_at_outer_face_print_mm": [
+        27.0,
+        78.0,
+        24.8
+      ]
+    }
+  },
+  {
+    "source_solid": 7,
+    "description_ko": "상부 몸통 / 뒤오른쪽",
+    "group": "P02_BODY",
+    "part": "P02_BODY_BR",
+    "quantity": 1,
+    "print_size_mm": [
+      75.0,
+      78.0,
+      87.8
+    ],
+    "assembly_bbox_mm": [
+      0.0,
+      -18.0,
+      30.2,
+      75.0,
+      60.0,
+      118.0
+    ],
+    "volume_mm3": 27652.072841233752,
+    "print_rotations_axis_degrees": [],
+    "print_translation_mm": [
+      -0.0,
+      18.0,
+      -30.2
+    ],
+    "cad_valid": true,
+    "cad_solids": 1
+  },
+  {
+    "source_solid": 7,
+    "description_ko": "상부 몸통 / 앞왼쪽",
+    "group": "P02_BODY",
+    "part": "P02_BODY_FL",
+    "quantity": 1,
+    "print_size_mm": [
+      79.0,
+      46.0,
+      87.8
+    ],
+    "assembly_bbox_mm": [
+      -75.0,
+      -60.0,
+      30.2,
+      4.0,
+      -14.0,
+      118.0
+    ],
+    "volume_mm3": 23967.85413419917,
+    "print_rotations_axis_degrees": [],
+    "print_translation_mm": [
+      75.0,
+      60.0,
+      -30.2
+    ],
+    "cad_valid": true,
+    "cad_solids": 1
+  },
+  {
+    "source_solid": 7,
+    "description_ko": "상부 몸통 / 앞오른쪽",
+    "group": "P02_BODY",
+    "part": "P02_BODY_FR",
+    "quantity": 1,
+    "print_size_mm": [
+      75.0,
+      46.0,
+      87.8
+    ],
+    "assembly_bbox_mm": [
+      0.0,
+      -60.0,
+      30.2,
+      75.0,
+      -14.0,
+      118.0
+    ],
+    "volume_mm3": 23710.05928619985,
+    "print_rotations_axis_degrees": [],
+    "print_translation_mm": [
+      -0.0,
+      60.0,
+      -30.2
+    ],
+    "cad_valid": true,
+    "cad_solids": 1
+  },
+  {
+    "source_solid": 7,
+    "description_ko": "상부 뚜껑 / 뒤왼쪽",
+    "group": "P02_CAP",
+    "part": "P02_CAP_BL",
+    "quantity": 1,
+    "print_size_mm": [
+      79.0,
+      32.000000000000014,
+      36.000000000000014
+    ],
+    "assembly_bbox_mm": [
+      -75.0,
+      27.999999999999993,
+      114.0,
+      4.0,
+      60.0,
+      150.0
+    ],
+    "volume_mm3": 13558.951954191589,
+    "print_rotations_axis_degrees": [
+      [
+        [
+          1,
+          0,
+          0
+        ],
+        180
+      ]
+    ],
+    "print_translation_mm": [
+      75.0,
+      60.00000000000002,
+      150.0
+    ],
+    "cad_valid": true,
+    "cad_solids": 1
+  },
+  {
+    "source_solid": 7,
+    "description_ko": "상부 뚜껑 / 뒤오른쪽",
+    "group": "P02_CAP",
+    "part": "P02_CAP_BR",
+    "quantity": 1,
+    "print_size_mm": [
+      75.0,
+      32.000000000000014,
+      36.000000000000014
+    ],
+    "assembly_bbox_mm": [
+      0.0,
+      27.999999999999993,
+      114.0,
+      75.0,
+      60.0,
+      150.0
+    ],
+    "volume_mm3": 13280.020306191727,
+    "print_rotations_axis_degrees": [
+      [
+        [
+          1,
+          0,
+          0
+        ],
+        180
+      ]
+    ],
+    "print_translation_mm": [
+      -0.0,
+      60.00000000000002,
+      150.0
+    ],
+    "cad_valid": true,
+    "cad_solids": 1
+  },
+  {
+    "source_solid": 7,
+    "description_ko": "상부 뚜껑 / 앞왼쪽",
+    "group": "P02_CAP",
+    "part": "P02_CAP_FL",
+    "quantity": 1,
+    "print_size_mm": [
+      79.0,
+      92.00000000000001,
+      36.0
+    ],
+    "assembly_bbox_mm": [
+      -75.0,
+      -60.0,
+      114.0,
+      4.0,
+      32.0,
+      150.0
+    ],
+    "volume_mm3": 28482.923115546455,
+    "print_rotations_axis_degrees": [
+      [
+        [
+          1,
+          0,
+          0
+        ],
+        180
+      ]
+    ],
+    "print_translation_mm": [
+      75.0,
+      32.00000000000002,
+      150.0
+    ],
+    "cad_valid": true,
+    "cad_solids": 1
+  },
+  {
+    "source_solid": 7,
+    "description_ko": "상부 뚜껑 / 앞오른쪽",
+    "group": "P02_CAP",
+    "part": "P02_CAP_FR",
+    "quantity": 1,
+    "print_size_mm": [
+      75.0,
+      92.00000000000001,
+      36.0
+    ],
+    "assembly_bbox_mm": [
+      0.0,
+      -60.0,
+      114.0,
+      75.0,
+      32.0,
+      150.0
+    ],
+    "volume_mm3": 27741.588850627035,
+    "print_rotations_axis_degrees": [
+      [
+        [
+          1,
+          0,
+          0
+        ],
+        180
+      ]
+    ],
+    "print_translation_mm": [
+      -0.0,
+      32.00000000000002,
+      150.0
+    ],
+    "cad_valid": true,
+    "cad_solids": 1
+  },
+  {
+    "source_solid": 8,
+    "description_ko": "서랍 전면판 (통짜)",
+    "group": "P03",
+    "part": "P03_FACE",
+    "quantity": 1,
+    "print_size_mm": [
+      93.33809511662429,
+      93.33809511662427,
+      6.700000000000003
+    ],
+    "assembly_bbox_mm": [
+      -55.0,
+      -63.0,
+      6.0,
+      55.0,
+      -56.3,
+      28.0
+    ],
+    "volume_mm3": 6786.489730056187,
+    "print_rotations_axis_degrees": [
+      [
+        [
+          1,
+          0,
+          0
+        ],
+        90
+      ],
+      [
+        [
+          0,
+          0,
+          1
+        ],
+        45
+      ]
+    ],
+    "print_translation_mm": [
+      34.648232278140824,
+      58.68986283848345,
+      63.0
+    ],
+    "cad_valid": true,
+    "cad_solids": 1
+  },
+  {
+    "source_solid": 8,
+    "description_ko": "서랍 트레이 / 왼쪽",
+    "group": "P03",
+    "part": "P03_TRAY_L",
+    "quantity": 1,
+    "print_size_mm": [
+      54.0,
+      87.3,
+      7.0
+    ],
+    "assembly_bbox_mm": [
+      -50.0,
+      -60.3,
+      10.3,
+      4.0,
+      27.0,
+      17.3
+    ],
+    "volume_mm3": 17938.285599205217,
+    "print_rotations_axis_degrees": [],
+    "print_translation_mm": [
+      50.0,
+      60.3,
+      -10.3
+    ],
+    "cad_valid": true,
+    "cad_solids": 1
+  },
+  {
+    "source_solid": 8,
+    "description_ko": "서랍 트레이 / 오른쪽",
+    "group": "P03",
+    "part": "P03_TRAY_R",
+    "quantity": 1,
+    "print_size_mm": [
+      50.0,
+      87.3,
+      7.0
+    ],
+    "assembly_bbox_mm": [
+      -1.6532731788489267e-15,
+      -60.3,
+      10.3,
+      50.0,
+      27.0,
+      17.3
+    ],
+    "volume_mm3": 17461.895007205796,
+    "print_rotations_axis_degrees": [],
+    "print_translation_mm": [
+      1.6532731788489267e-15,
+      60.3,
+      -10.3
+    ],
+    "cad_valid": true,
+    "cad_solids": 1
+  },
+  {
+    "source_solid": 9,
+    "description_ko": "서랍 손잡이",
+    "group": "P04",
+    "part": "P04_Drawer_pull",
+    "quantity": 1,
+    "print_size_mm": [
+      11.2,
+      11.2,
+      5.799999999999998
+    ],
+    "assembly_bbox_mm": [
+      -5.6,
+      -68.8,
+      11.4,
+      5.6,
+      -63.0,
+      22.6
+    ],
+    "volume_mm3": 423.7380171161966,
+    "print_rotations_axis_degrees": [
+      [
+        [
+          1,
+          0,
+          0
+        ],
+        90
+      ]
+    ],
+    "print_translation_mm": [
+      5.6,
+      22.60000000000001,
+      68.8
+    ],
+    "cad_valid": true,
+    "cad_solids": 1
+  },
+  {
+    "source_solid": 1,
+    "description_ko": "스피커 그릴",
+    "group": "P05",
+    "part": "P05_Speaker_grille",
+    "quantity": 1,
+    "print_size_mm": [
+      50.0,
+      50.0,
+      2.200000000000009
+    ],
+    "assembly_bbox_mm": [
+      75.0,
+      -10.0,
+      60.0,
+      77.2,
+      40.0,
+      110.0
+    ],
+    "volume_mm3": 3180.320744044161,
+    "print_rotations_axis_degrees": [
+      [
+        [
+          0,
+          1,
+          0
+        ],
+        90
+      ]
+    ],
+    "print_translation_mm": [
+      -60.000000000000014,
+      10.0,
+      77.19999999999999
+    ],
+    "cad_valid": true,
+    "cad_solids": 1
+  },
+  {
+    "source_solid": 2,
+    "description_ko": "차광 덮개",
+    "group": "P06",
+    "part": "P06_Light_baffle",
+    "quantity": 1,
+    "print_size_mm": [
+      56.00000000000001,
+      54.0,
+      19.0
+    ],
+    "assembly_bbox_mm": [
+      53.6,
+      -12.0,
+      57.0,
+      72.6,
+      42.0,
+      113.0
+    ],
+    "volume_mm3": 15639.935999999987,
+    "print_rotations_axis_degrees": [
+      [
+        [
+          0,
+          1,
+          0
+        ],
+        -90
+      ]
+    ],
+    "print_translation_mm": [
+      113.0,
+      12.0,
+      -53.60000000000001
+    ],
+    "cad_valid": true,
+    "cad_solids": 1
+  },
+  {
+    "source_solid": 4,
+    "description_ko": "시작 버튼 캡",
+    "group": "P07",
+    "part": "P07_Start_button_cap",
+    "quantity": 1,
+    "print_size_mm": [
+      17.0,
+      17.0,
+      6.800000000000011
+    ],
+    "assembly_bbox_mm": [
+      43.5,
+      -45.5,
+      148.0,
+      60.5,
+      -28.5,
+      154.8
+    ],
+    "volume_mm3": 1058.2769012882602,
+    "print_rotations_axis_degrees": [],
+    "print_translation_mm": [
+      -43.5,
+      45.5,
+      -148.0
+    ],
+    "cad_valid": true,
+    "cad_solids": 1
+  },
+  {
+    "source_solid": 5,
+    "description_ko": "상태등 렌즈",
+    "group": "P08",
+    "part": "P08_Status_light_lens",
+    "quantity": 1,
+    "print_size_mm": [
+      5.0,
+      5.0,
+      3.0
+    ],
+    "assembly_bbox_mm": [
+      29.5,
+      -39.5,
+      149.0,
+      34.5,
+      -34.5,
+      152.0
+    ],
+    "volume_mm3": 58.904862254808606,
+    "print_rotations_axis_degrees": [],
+    "print_translation_mm": [
+      -29.5,
+      39.5,
+      -149.0
+    ],
+    "cad_valid": true,
+    "cad_solids": 1
+  },
+  {
+    "source_solid": 10,
+    "description_ko": "카메라 지지대 / 짧은 왼쪽",
+    "group": "P09",
+    "part": "P09_BRIDGE_L",
+    "quantity": 1,
+    "print_size_mm": [
+      45.5000001,
+      39.0,
+      15.400000000000006
+    ],
+    "assembly_bbox_mm": [
+      -67.5000001,
+      -31.0,
+      116.6,
+      -22.0,
+      8.0,
+      132.0
+    ],
+    "volume_mm3": 4053.5881338006707,
+    "print_rotations_axis_degrees": [],
+    "print_translation_mm": [
+      67.5000001,
+      31.0,
+      -116.6
+    ],
+    "cad_valid": true,
+    "cad_solids": 1
+  },
+  {
+    "source_solid": 10,
+    "description_ko": "카메라 지지대 / 긴 오른쪽",
+    "group": "P09",
+    "part": "P09_BRIDGE_R",
+    "quantity": 1,
+    "print_size_mm": [
+      93.5000001,
+      39.0,
+      15.400000000000006
+    ],
+    "assembly_bbox_mm": [
+      -26.0,
+      -31.0,
+      116.6,
+      67.5000001,
+      8.0,
+      132.0
+    ],
+    "volume_mm3": 7745.416391299284,
+    "print_rotations_axis_degrees": [],
+    "print_translation_mm": [
+      26.0,
+      31.0,
+      -116.6
+    ],
+    "cad_valid": true,
+    "cad_solids": 1
+  },
+  {
+    "source_solid": 18,
+    "description_ko": "전자부품 장착판",
+    "group": "P10",
+    "part": "P10_Electronics_mount",
+    "quantity": 1,
+    "print_size_mm": [
+      66.0,
+      49.00000000000001,
+      2.400000000000004
+    ],
+    "assembly_bbox_mm": [
+      -33.0,
+      52.6,
+      37.0,
+      33.0,
+      55.0,
+      86.0
+    ],
+    "volume_mm3": 7674.439653418799,
+    "print_rotations_axis_degrees": [
+      [
+        [
+          1,
+          0,
+          0
+        ],
+        90
+      ]
+    ],
+    "print_translation_mm": [
+      33.0,
+      86.0,
+      -52.60000000000001
+    ],
+    "cad_valid": true,
+    "cad_solids": 1
+  },
+  {
+    "source_solid": 25,
+    "description_ko": "받침발 1",
+    "group": "P11",
+    "part": "P11_Foot_1",
+    "quantity": 1,
+    "print_size_mm": [
+      13.0,
+      13.0,
+      4.0
+    ],
+    "assembly_bbox_mm": [
+      -62.5,
+      -47.5,
+      -4.0,
+      -49.5,
+      -34.5,
+      0.0
+    ],
+    "volume_mm3": 530.929158456675,
+    "print_rotations_axis_degrees": [],
+    "print_translation_mm": [
+      62.5,
+      47.5,
+      4.0
+    ],
+    "cad_valid": true,
+    "cad_solids": 1
+  },
+  {
+    "source_solid": 26,
+    "description_ko": "받침발 2",
+    "group": "P12",
+    "part": "P12_Foot_2",
+    "quantity": 1,
+    "print_size_mm": [
+      13.0,
+      13.0,
+      4.0
+    ],
+    "assembly_bbox_mm": [
+      -62.5,
+      34.5,
+      -4.0,
+      -49.5,
+      47.5,
+      0.0
+    ],
+    "volume_mm3": 530.929158456675,
+    "print_rotations_axis_degrees": [],
+    "print_translation_mm": [
+      62.5,
+      -34.5,
+      4.0
+    ],
+    "cad_valid": true,
+    "cad_solids": 1
+  },
+  {
+    "source_solid": 27,
+    "description_ko": "받침발 3",
+    "group": "P13",
+    "part": "P13_Foot_3",
+    "quantity": 1,
+    "print_size_mm": [
+      13.0,
+      13.0,
+      4.0
+    ],
+    "assembly_bbox_mm": [
+      49.5,
+      -47.5,
+      -4.0,
+      62.5,
+      -34.5,
+      0.0
+    ],
+    "volume_mm3": 530.929158456675,
+    "print_rotations_axis_degrees": [],
+    "print_translation_mm": [
+      -49.5,
+      47.5,
+      4.0
+    ],
+    "cad_valid": true,
+    "cad_solids": 1
+  },
+  {
+    "source_solid": 28,
+    "description_ko": "받침발 4",
+    "group": "P14",
+    "part": "P14_Foot_4",
+    "quantity": 1,
+    "print_size_mm": [
+      13.0,
+      13.0,
+      4.0
+    ],
+    "assembly_bbox_mm": [
+      49.5,
+      34.5,
+      -4.0,
+      62.5,
+      47.5,
+      0.0
+    ],
+    "volume_mm3": 530.929158456675,
+    "print_rotations_axis_degrees": [],
+    "print_translation_mm": [
+      -49.5,
+      -34.5,
+      4.0
+    ],
+    "cad_valid": true,
+    "cad_solids": 1
+  },
+  {
+    "source_solid": 29,
+    "description_ko": "전시 카드 받침",
+    "group": "P15",
+    "part": "P15_Display_card_rail",
+    "quantity": 1,
+    "print_size_mm": [
+      75.2976213133893,
+      75.29762131338929,
+      7.001156757107639
+    ],
+    "assembly_bbox_mm": [
+      -49.0,
+      22.0,
+      150.0,
+      49.0,
+      34.0,
+      157.0
+    ],
+    "volume_mm3": 7633.257682351598,
+    "print_rotations_axis_degrees": [
+      [
+        [
+          0,
+          0,
+          1
+        ],
+        45
+      ]
+    ],
+    "print_translation_mm": [
+      57.44722215136416,
+      17.849242404917497,
+      -150.0
+    ],
+    "cad_valid": true,
+    "cad_solids": 1
+  }
+]

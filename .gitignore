@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+sw/firmware/src/secrets.h
+*.bin
+.pio/
+sw/decoder/data/
+sw/decoder/photos/

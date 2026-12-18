@@ -1,0 +1,1119 @@
+{
+  "units": "mm",
+  "print_volume_limit_mm": [
+    100,
+    100,
+    100
+  ],
+  "main_printed_parts": 28,
+  "max_axis_dimension_mm": 93.5000001,
+  "nominal_tongue_clearance_per_side_mm": 0.18,
+  "all_checks_passed": true,
+  "errors": [],
+  "mesh_checks": [
+    {
+      "part": "P01_BL",
+      "triangles": 1806,
+      "mesh_vertices": 903,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_mesh_volume": true,
+      "mesh_components": 1,
+      "mesh_bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          79.0,
+          78.0,
+          33.29999923706055
+        ]
+      ],
+      "mesh_size_mm": [
+        79.0,
+        78.0,
+        33.29999923706055
+      ],
+      "within_100mm": true,
+      "cad_valid_after_STEP_reload": true,
+      "cad_solids": 1
+    },
+    {
+      "part": "P01_BR",
+      "triangles": 1810,
+      "mesh_vertices": 905,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_mesh_volume": true,
+      "mesh_components": 1,
+      "mesh_bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          75.0,
+          78.0,
+          33.29999923706055
+        ]
+      ],
+      "mesh_size_mm": [
+        75.0,
+        78.0,
+        33.29999923706055
+      ],
+      "within_100mm": true,
+      "cad_valid_after_STEP_reload": true,
+      "cad_solids": 1
+    },
+    {
+      "part": "P01_FL",
+      "triangles": 1790,
+      "mesh_vertices": 895,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_mesh_volume": true,
+      "mesh_components": 1,
+      "mesh_bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          79.0,
+          46.0,
+          33.29999923706055
+        ]
+      ],
+      "mesh_size_mm": [
+        79.0,
+        46.0,
+        33.29999923706055
+      ],
+      "within_100mm": true,
+      "cad_valid_after_STEP_reload": true,
+      "cad_solids": 1
+    },
+    {
+      "part": "P01_FR",
+      "triangles": 1790,
+      "mesh_vertices": 895,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_mesh_volume": true,
+      "mesh_components": 1,
+      "mesh_bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          75.0,
+          46.0,
+          33.29999923706055
+        ]
+      ],
+      "mesh_size_mm": [
+        75.0,
+        46.0,
+        33.29999923706055
+      ],
+      "within_100mm": true,
+      "cad_valid_after_STEP_reload": true,
+      "cad_solids": 1
+    },
+    {
+      "part": "P02_BODY_BL",
+      "triangles": 5572,
+      "mesh_vertices": 2784,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_mesh_volume": true,
+      "mesh_components": 1,
+      "mesh_bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          79.0,
+          78.0,
+          87.80000305175781
+        ]
+      ],
+      "mesh_size_mm": [
+        79.0,
+        78.0,
+        87.80000305175781
+      ],
+      "within_100mm": true,
+      "cad_valid_after_STEP_reload": true,
+      "cad_solids": 1
+    },
+    {
+      "part": "P02_BODY_BR",
+      "triangles": 7168,
+      "mesh_vertices": 3574,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_mesh_volume": true,
+      "mesh_components": 1,
+      "mesh_bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          75.0,
+          78.0,
+          87.80000305175781
+        ]
+      ],
+      "mesh_size_mm": [
+        75.0,
+        78.0,
+        87.80000305175781
+      ],
+      "within_100mm": true,
+      "cad_valid_after_STEP_reload": true,
+      "cad_solids": 1
+    },
+    {
+      "part": "P02_BODY_FL",
+      "triangles": 1444,
+      "mesh_vertices": 722,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_mesh_volume": true,
+      "mesh_components": 1,
+      "mesh_bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          79.0,
+          46.0,
+          87.80000305175781
+        ]
+      ],
+      "mesh_size_mm": [
+        79.0,
+        46.0,
+        87.80000305175781
+      ],
+      "within_100mm": true,
+      "cad_valid_after_STEP_reload": true,
+      "cad_solids": 1
+    },
+    {
+      "part": "P02_BODY_FR",
+      "triangles": 1444,
+      "mesh_vertices": 722,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_mesh_volume": true,
+      "mesh_components": 1,
+      "mesh_bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          75.0,
+          46.0,
+          87.80000305175781
+        ]
+      ],
+      "mesh_size_mm": [
+        75.0,
+        46.0,
+        87.80000305175781
+      ],
+      "within_100mm": true,
+      "cad_valid_after_STEP_reload": true,
+      "cad_solids": 1
+    },
+    {
+      "part": "P02_CAP_BL",
+      "triangles": 472,
+      "mesh_vertices": 238,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_mesh_volume": true,
+      "mesh_components": 1,
+      "mesh_bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          79.0,
+          32.0,
+          36.0
+        ]
+      ],
+      "mesh_size_mm": [
+        79.0,
+        32.0,
+        36.0
+      ],
+      "within_100mm": true,
+      "cad_valid_after_STEP_reload": true,
+      "cad_solids": 1
+    },
+    {
+      "part": "P02_CAP_BR",
+      "triangles": 472,
+      "mesh_vertices": 238,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_mesh_volume": true,
+      "mesh_components": 1,
+      "mesh_bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          75.0,
+          32.0,
+          36.0
+        ]
+      ],
+      "mesh_size_mm": [
+        75.0,
+        32.0,
+        36.0
+      ],
+      "within_100mm": true,
+      "cad_valid_after_STEP_reload": true,
+      "cad_solids": 1
+    },
+    {
+      "part": "P02_CAP_FL",
+      "triangles": 1140,
+      "mesh_vertices": 570,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_mesh_volume": true,
+      "mesh_components": 1,
+      "mesh_bounds_mm": [
+        [
+          0.0,
+          0.0,
+          -1.2237026755467753e-15
+        ],
+        [
+          79.0,
+          92.0,
+          36.0
+        ]
+      ],
+      "mesh_size_mm": [
+        79.0,
+        92.0,
+        36.0
+      ],
+      "within_100mm": true,
+      "cad_valid_after_STEP_reload": true,
+      "cad_solids": 1
+    },
+    {
+      "part": "P02_CAP_FR",
+      "triangles": 2412,
+      "mesh_vertices": 1202,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_mesh_volume": true,
+      "mesh_components": 1,
+      "mesh_bounds_mm": [
+        [
+          0.0,
+          0.0,
+          -1.2237026755467753e-15
+        ],
+        [
+          75.0,
+          92.0,
+          36.0
+        ]
+      ],
+      "mesh_size_mm": [
+        75.0,
+        92.0,
+        36.0
+      ],
+      "within_100mm": true,
+      "cad_valid_after_STEP_reload": true,
+      "cad_solids": 1
+    },
+    {
+      "part": "P03_FACE",
+      "triangles": 1320,
+      "mesh_vertices": 660,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_mesh_volume": true,
+      "mesh_components": 1,
+      "mesh_bounds_mm": [
+        [
+          0.0,
+          0.0,
+          -1.5543122080054396e-16
+        ],
+        [
+          93.33809661865234,
+          93.33809661865234,
+          6.699999809265137
+        ]
+      ],
+      "mesh_size_mm": [
+        93.33809661865234,
+        93.33809661865234,
+        6.699999809265137
+      ],
+      "within_100mm": true,
+      "cad_valid_after_STEP_reload": true,
+      "cad_solids": 1
+    },
+    {
+      "part": "P03_TRAY_L",
+      "triangles": 1036,
+      "mesh_vertices": 520,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_mesh_volume": true,
+      "mesh_components": 1,
+      "mesh_bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          54.0,
+          87.30000305175781,
+          7.0
+        ]
+      ],
+      "mesh_size_mm": [
+        54.0,
+        87.30000305175781,
+        7.0
+      ],
+      "within_100mm": true,
+      "cad_valid_after_STEP_reload": true,
+      "cad_solids": 1
+    },
+    {
+      "part": "P03_TRAY_R",
+      "triangles": 1036,
+      "mesh_vertices": 520,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_mesh_volume": true,
+      "mesh_components": 1,
+      "mesh_bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          50.0,
+          87.30000305175781,
+          7.0
+        ]
+      ],
+      "mesh_size_mm": [
+        50.0,
+        87.30000305175781,
+        7.0
+      ],
+      "within_100mm": true,
+      "cad_valid_after_STEP_reload": true,
+      "cad_solids": 1
+    },
+    {
+      "part": "P04_Drawer_pull",
+      "triangles": 1892,
+      "mesh_vertices": 948,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_mesh_volume": true,
+      "mesh_components": 1,
+      "mesh_bounds_mm": [
+        [
+          0.0011069532483816147,
+          1.7763568394002505e-15,
+          -6.212333393949723e-16
+        ],
+        [
+          11.198892593383789,
+          11.199999809265137,
+          5.800000190734863
+        ]
+      ],
+      "mesh_size_mm": [
+        11.197785640135407,
+        11.199999809265135,
+        5.800000190734864
+      ],
+      "within_100mm": true,
+      "cad_valid_after_STEP_reload": true,
+      "cad_solids": 1
+    },
+    {
+      "part": "P05_Speaker_grille",
+      "triangles": 8968,
+      "mesh_vertices": 4460,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_mesh_volume": true,
+      "mesh_components": 1,
+      "mesh_bounds_mm": [
+        [
+          0.0,
+          0.004941755905747414,
+          -2.7755575615628914e-15
+        ],
+        [
+          50.0,
+          49.995059967041016,
+          2.200000047683716
+        ]
+      ],
+      "mesh_size_mm": [
+        50.0,
+        49.99011821113527,
+        2.2000000476837185
+      ],
+      "within_100mm": true,
+      "cad_valid_after_STEP_reload": true,
+      "cad_solids": 1
+    },
+    {
+      "part": "P06_Light_baffle",
+      "triangles": 28,
+      "mesh_vertices": 16,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_mesh_volume": true,
+      "mesh_components": 1,
+      "mesh_bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          56.0,
+          54.0,
+          19.0
+        ]
+      ],
+      "mesh_size_mm": [
+        56.0,
+        54.0,
+        19.0
+      ],
+      "within_100mm": true,
+      "cad_valid_after_STEP_reload": true,
+      "cad_solids": 1
+    },
+    {
+      "part": "P07_Start_button_cap",
+      "triangles": 1260,
+      "mesh_vertices": 632,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_mesh_volume": true,
+      "mesh_components": 1,
+      "mesh_bounds_mm": [
+        [
+          0.0,
+          0.001680196961387992,
+          0.0
+        ],
+        [
+          17.0,
+          16.998319625854492,
+          6.800000190734863
+        ]
+      ],
+      "mesh_size_mm": [
+        17.0,
+        16.996639428893104,
+        6.800000190734863
+      ],
+      "within_100mm": true,
+      "cad_valid_after_STEP_reload": true,
+      "cad_solids": 1
+    },
+    {
+      "part": "P08_Status_light_lens",
+      "triangles": 628,
+      "mesh_vertices": 316,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_mesh_volume": true,
+      "mesh_components": 1,
+      "mesh_bounds_mm": [
+        [
+          0.0,
+          0.0004941755905747414,
+          0.0
+        ],
+        [
+          5.0,
+          4.999505996704102,
+          3.0
+        ]
+      ],
+      "mesh_size_mm": [
+        5.0,
+        4.999011821113527,
+        3.0
+      ],
+      "within_100mm": true,
+      "cad_valid_after_STEP_reload": true,
+      "cad_solids": 1
+    },
+    {
+      "part": "P09_BRIDGE_L",
+      "triangles": 876,
+      "mesh_vertices": 438,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_mesh_volume": true,
+      "mesh_components": 1,
+      "mesh_bounds_mm": [
+        [
+          9.999999406318238e-08,
+          0.0,
+          0.0
+        ],
+        [
+          45.5,
+          39.0,
+          15.399999618530273
+        ]
+      ],
+      "mesh_size_mm": [
+        45.499999900000006,
+        39.0,
+        15.399999618530273
+      ],
+      "within_100mm": true,
+      "cad_valid_after_STEP_reload": true,
+      "cad_solids": 1
+    },
+    {
+      "part": "P09_BRIDGE_R",
+      "triangles": 3952,
+      "mesh_vertices": 1966,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_mesh_volume": true,
+      "mesh_components": 1,
+      "mesh_bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          93.5,
+          39.0,
+          15.399999618530273
+        ]
+      ],
+      "mesh_size_mm": [
+        93.5,
+        39.0,
+        15.399999618530273
+      ],
+      "within_100mm": true,
+      "cad_valid_after_STEP_reload": true,
+      "cad_solids": 1
+    },
+    {
+      "part": "P10_Electronics_mount",
+      "triangles": 2556,
+      "mesh_vertices": 1272,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_mesh_volume": true,
+      "mesh_components": 1,
+      "mesh_bounds_mm": [
+        [
+          0.0,
+          0.0,
+          -1.8858869609772797e-16
+        ],
+        [
+          66.0,
+          49.0,
+          2.4000000953674316
+        ]
+      ],
+      "mesh_size_mm": [
+        66.0,
+        49.0,
+        2.4000000953674316
+      ],
+      "within_100mm": true,
+      "cad_valid_after_STEP_reload": true,
+      "cad_solids": 1
+    },
+    {
+      "part": "P11_Foot_1",
+      "triangles": 628,
+      "mesh_vertices": 316,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_mesh_volume": true,
+      "mesh_components": 1,
+      "mesh_bounds_mm": [
+        [
+          0.0,
+          0.0012848564656451344,
+          0.0
+        ],
+        [
+          13.0,
+          12.9987154006958,
+          4.0
+        ]
+      ],
+      "mesh_size_mm": [
+        13.0,
+        12.997430544230156,
+        4.0
+      ],
+      "within_100mm": true,
+      "cad_valid_after_STEP_reload": true,
+      "cad_solids": 1
+    },
+    {
+      "part": "P12_Foot_2",
+      "triangles": 628,
+      "mesh_vertices": 316,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_mesh_volume": true,
+      "mesh_components": 1,
+      "mesh_bounds_mm": [
+        [
+          0.0,
+          0.0012848564656451344,
+          0.0
+        ],
+        [
+          13.0,
+          12.9987154006958,
+          4.0
+        ]
+      ],
+      "mesh_size_mm": [
+        13.0,
+        12.997430544230156,
+        4.0
+      ],
+      "within_100mm": true,
+      "cad_valid_after_STEP_reload": true,
+      "cad_solids": 1
+    },
+    {
+      "part": "P13_Foot_3",
+      "triangles": 628,
+      "mesh_vertices": 316,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_mesh_volume": true,
+      "mesh_components": 1,
+      "mesh_bounds_mm": [
+        [
+          0.0,
+          0.0012848564656451344,
+          0.0
+        ],
+        [
+          13.0,
+          12.9987154006958,
+          4.0
+        ]
+      ],
+      "mesh_size_mm": [
+        13.0,
+        12.997430544230156,
+        4.0
+      ],
+      "within_100mm": true,
+      "cad_valid_after_STEP_reload": true,
+      "cad_solids": 1
+    },
+    {
+      "part": "P14_Foot_4",
+      "triangles": 628,
+      "mesh_vertices": 316,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_mesh_volume": true,
+      "mesh_components": 1,
+      "mesh_bounds_mm": [
+        [
+          0.0,
+          0.0012848564656451344,
+          0.0
+        ],
+        [
+          13.0,
+          12.9987154006958,
+          4.0
+        ]
+      ],
+      "mesh_size_mm": [
+        13.0,
+        12.997430544230156,
+        4.0
+      ],
+      "within_100mm": true,
+      "cad_valid_after_STEP_reload": true,
+      "cad_solids": 1
+    },
+    {
+      "part": "P15_Display_card_rail",
+      "triangles": 1308,
+      "mesh_vertices": 656,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_mesh_volume": true,
+      "mesh_components": 1,
+      "mesh_bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          75.29646301269531,
+          75.29646301269531,
+          7.0
+        ]
+      ],
+      "mesh_size_mm": [
+        75.29646301269531,
+        75.29646301269531,
+        7.0
+      ],
+      "within_100mm": true,
+      "cad_valid_after_STEP_reload": true,
+      "cad_solids": 1
+    }
+  ],
+  "geometry_checks": [
+    {
+      "source_solid": 6,
+      "parts": [
+        "P01_BL",
+        "P01_BR",
+        "P01_FL",
+        "P01_FR"
+      ],
+      "original_volume_mm3": 110472.14248931104,
+      "new_total_volume_mm3": 110314.908673312,
+      "clearance_material_removed_mm3": 157.23381599903223,
+      "material_outside_original_mm3": 0.0,
+      "same_source_part_overlap_mm3": 0.0,
+      "overlap_pairs": [],
+      "provenance_ko": "원본 압축 파일의 분할 검증 기록. 분할 전 원본 STEP는 이번 입력에 없어 해당 원본 대비 검사를 재실행하지 않음."
+    },
+    {
+      "source_solid": 7,
+      "parts": [
+        "P02_BODY_BL",
+        "P02_BODY_BR",
+        "P02_BODY_FL",
+        "P02_BODY_FR",
+        "P02_CAP_BL",
+        "P02_CAP_BR",
+        "P02_CAP_FL",
+        "P02_CAP_FR"
+      ],
+      "original_volume_mm3": 190012.37734562537,
+      "new_total_volume_mm3": 189063.1393590069,
+      "clearance_material_removed_mm3": 448.1413920003106,
+      "material_outside_original_mm3": 0.0,
+      "same_source_part_overlap_mm3": 0.0,
+      "overlap_pairs": [],
+      "provenance_ko": "원본 압축 파일의 분할 검증 기록. 분할 전 원본 STEP는 이번 입력에 없어 해당 원본 대비 검사를 재실행하지 않음. 배선 구멍 절삭량과 변경 부품이 기존 형상의 부분집합인 것은 이번에 별도 검증.",
+      "cable_hole_material_removed_mm3": 501.09659461816045,
+      "total_material_removed_mm3": 949.237986618471
+    },
+    {
+      "source_solid": 8,
+      "parts": [
+        "P03_FACE",
+        "P03_TRAY_L",
+        "P03_TRAY_R"
+      ],
+      "original_volume_mm3": 42290.24838446836,
+      "new_total_volume_mm3": 42186.67033646748,
+      "clearance_material_removed_mm3": 103.57804800087615,
+      "material_outside_original_mm3": 0.0,
+      "same_source_part_overlap_mm3": 0.0,
+      "overlap_pairs": [],
+      "provenance_ko": "원본 압축 파일의 분할 검증 기록. 분할 전 원본 STEP는 이번 입력에 없어 해당 원본 대비 검사를 재실행하지 않음."
+    },
+    {
+      "source_solid": 9,
+      "parts": [
+        "P04_Drawer_pull"
+      ],
+      "original_volume_mm3": 423.7380171161966,
+      "new_total_volume_mm3": 423.7380171161981,
+      "clearance_material_removed_mm3": -1.4779288903810084e-12,
+      "material_outside_original_mm3": 0.0,
+      "same_source_part_overlap_mm3": 0.0,
+      "overlap_pairs": [],
+      "provenance_ko": "원본 압축 파일의 분할 검증 기록. 분할 전 원본 STEP는 이번 입력에 없어 해당 원본 대비 검사를 재실행하지 않음."
+    },
+    {
+      "source_solid": 1,
+      "parts": [
+        "P05_Speaker_grille"
+      ],
+      "original_volume_mm3": 3180.320744044161,
+      "new_total_volume_mm3": 3180.320744044161,
+      "clearance_material_removed_mm3": 0.0,
+      "material_outside_original_mm3": 0.0,
+      "same_source_part_overlap_mm3": 0.0,
+      "overlap_pairs": [],
+      "provenance_ko": "원본 압축 파일의 분할 검증 기록. 분할 전 원본 STEP는 이번 입력에 없어 해당 원본 대비 검사를 재실행하지 않음."
+    },
+    {
+      "source_solid": 2,
+      "parts": [
+        "P06_Light_baffle"
+      ],
+      "original_volume_mm3": 15639.935999999987,
+      "new_total_volume_mm3": 15639.935999999987,
+      "clearance_material_removed_mm3": 0.0,
+      "material_outside_original_mm3": 0.0,
+      "same_source_part_overlap_mm3": 0.0,
+      "overlap_pairs": [],
+      "provenance_ko": "원본 압축 파일의 분할 검증 기록. 분할 전 원본 STEP는 이번 입력에 없어 해당 원본 대비 검사를 재실행하지 않음."
+    },
+    {
+      "source_solid": 4,
+      "parts": [
+        "P07_Start_button_cap"
+      ],
+      "original_volume_mm3": 1058.2769012882602,
+      "new_total_volume_mm3": 1058.2769012882602,
+      "clearance_material_removed_mm3": 0.0,
+      "material_outside_original_mm3": 0.0,
+      "same_source_part_overlap_mm3": 0.0,
+      "overlap_pairs": [],
+      "provenance_ko": "원본 압축 파일의 분할 검증 기록. 분할 전 원본 STEP는 이번 입력에 없어 해당 원본 대비 검사를 재실행하지 않음."
+    },
+    {
+      "source_solid": 5,
+      "parts": [
+        "P08_Status_light_lens"
+      ],
+      "original_volume_mm3": 58.904862254808606,
+      "new_total_volume_mm3": 58.904862254808606,
+      "clearance_material_removed_mm3": 0.0,
+      "material_outside_original_mm3": 0.0,
+      "same_source_part_overlap_mm3": 0.0,
+      "overlap_pairs": [],
+      "provenance_ko": "원본 압축 파일의 분할 검증 기록. 분할 전 원본 STEP는 이번 입력에 없어 해당 원본 대비 검사를 재실행하지 않음."
+    },
+    {
+      "source_solid": 10,
+      "parts": [
+        "P09_BRIDGE_L",
+        "P09_BRIDGE_R"
+      ],
+      "original_volume_mm3": 11820.574151354343,
+      "new_total_volume_mm3": 11799.004525099943,
+      "clearance_material_removed_mm3": 21.569626254400646,
+      "material_outside_original_mm3": 0.0,
+      "same_source_part_overlap_mm3": 0.0,
+      "overlap_pairs": [],
+      "provenance_ko": "원본 압축 파일의 분할 검증 기록. 분할 전 원본 STEP는 이번 입력에 없어 해당 원본 대비 검사를 재실행하지 않음."
+    },
+    {
+      "source_solid": 18,
+      "parts": [
+        "P10_Electronics_mount"
+      ],
+      "original_volume_mm3": 7674.439653418799,
+      "new_total_volume_mm3": 7674.439653418799,
+      "clearance_material_removed_mm3": 0.0,
+      "material_outside_original_mm3": 0.0,
+      "same_source_part_overlap_mm3": 0.0,
+      "overlap_pairs": [],
+      "provenance_ko": "원본 압축 파일의 분할 검증 기록. 분할 전 원본 STEP는 이번 입력에 없어 해당 원본 대비 검사를 재실행하지 않음."
+    },
+    {
+      "source_solid": 25,
+      "parts": [
+        "P11_Foot_1"
+      ],
+      "original_volume_mm3": 530.929158456675,
+      "new_total_volume_mm3": 530.929158456675,
+      "clearance_material_removed_mm3": 0.0,
+      "material_outside_original_mm3": 0.0,
+      "same_source_part_overlap_mm3": 0.0,
+      "overlap_pairs": [],
+      "provenance_ko": "원본 압축 파일의 분할 검증 기록. 분할 전 원본 STEP는 이번 입력에 없어 해당 원본 대비 검사를 재실행하지 않음."
+    },
+    {
+      "source_solid": 26,
+      "parts": [
+        "P12_Foot_2"
+      ],
+      "original_volume_mm3": 530.929158456675,
+      "new_total_volume_mm3": 530.929158456675,
+      "clearance_material_removed_mm3": 0.0,
+      "material_outside_original_mm3": 0.0,
+      "same_source_part_overlap_mm3": 0.0,
+      "overlap_pairs": [],
+      "provenance_ko": "원본 압축 파일의 분할 검증 기록. 분할 전 원본 STEP는 이번 입력에 없어 해당 원본 대비 검사를 재실행하지 않음."
+    },
+    {
+      "source_solid": 27,
+      "parts": [
+        "P13_Foot_3"
+      ],
+      "original_volume_mm3": 530.929158456675,
+      "new_total_volume_mm3": 530.929158456675,
+      "clearance_material_removed_mm3": 0.0,
+      "material_outside_original_mm3": 0.0,
+      "same_source_part_overlap_mm3": 0.0,
+      "overlap_pairs": [],
+      "provenance_ko": "원본 압축 파일의 분할 검증 기록. 분할 전 원본 STEP는 이번 입력에 없어 해당 원본 대비 검사를 재실행하지 않음."
+    },
+    {
+      "source_solid": 28,
+      "parts": [
+        "P14_Foot_4"
+      ],
+      "original_volume_mm3": 530.929158456675,
+      "new_total_volume_mm3": 530.929158456675,
+      "clearance_material_removed_mm3": 0.0,
+      "material_outside_original_mm3": 0.0,
+      "same_source_part_overlap_mm3": 0.0,
+      "overlap_pairs": [],
+      "provenance_ko": "원본 압축 파일의 분할 검증 기록. 분할 전 원본 STEP는 이번 입력에 없어 해당 원본 대비 검사를 재실행하지 않음."
+    },
+    {
+      "source_solid": 29,
+      "parts": [
+        "P15_Display_card_rail"
+      ],
+      "original_volume_mm3": 7633.257682351598,
+      "new_total_volume_mm3": 7633.257682351838,
+      "clearance_material_removed_mm3": -2.4010660126805305e-10,
+      "material_outside_original_mm3": 0.0,
+      "same_source_part_overlap_mm3": 0.0,
+      "overlap_pairs": [],
+      "provenance_ko": "원본 압축 파일의 분할 검증 기록. 분할 전 원본 STEP는 이번 입력에 없어 해당 원본 대비 검사를 재실행하지 않음."
+    }
+  ],
+  "limitations_ko": [
+    "실제 프린터 출력 및 조립 시험은 수행하지 않았습니다.",
+    "100mm 검증에는 서포트·브림·스커트·래프트가 포함되지 않습니다.",
+    "원본의 기구·전자부품 적합성 및 강도는 검증 범위가 아닙니다.",
+    "서로 다른 원본 부품 간 기존 간섭은 수정하지 않았습니다.",
+    "배선 구멍은 케이블 규격이 지정되지 않아 공칭 내경 16 mm로 설정했습니다. 커넥터 및 케이블 실측 치수, 출력 오차와 필요한 여유를 확인하세요.",
+    "모따기는 배선 고정 장치나 방수 실링이 아닙니다. 실제 마찰·인장·방수 성능은 시험하지 않았습니다."
+  ],
+  "assembly_checks": [
+    {
+      "file": "Classic_split_assembled.step",
+      "valid_after_reload": true,
+      "solids": 28,
+      "modified_part_found": true
+    },
+    {
+      "file": "Classic_split_WITH_REFERENCES_DO_NOT_PRINT.step",
+      "valid_after_reload": true,
+      "solids": 46,
+      "modified_part_found": true
+    }
+  ],
+  "cable_hole_checks": {
+    "part": "P02_BODY_BL",
+    "hole": {
+      "minimum_clear_diameter_mm": 16.0,
+      "mouth_diameter_mm": 17.2,
+      "chamfer_mm": 0.6,
+      "chamfer_angle_degrees": 45,
+      "center_at_outer_face_assembly_mm": [
+        -48.0,
+        60.0,
+        55.0
+      ],
+      "axis_assembly": [
+        0,
+        1,
+        0
+      ],
+      "wall_inner_outer_y_mm": [
+        57.6,
+        60.0
+      ],
+      "center_at_outer_face_print_mm": [
+        27.0,
+        78.0,
+        24.8
+      ]
+    },
+    "old_volume_mm3": 31170.765465436467,
+    "new_volume_mm3": 30669.668870818306,
+    "removed_volume_mm3": 501.09659461816045,
+    "analytical_expected_removed_volume_mm3": 501.0965946181861,
+    "material_added_mm3": 0.0,
+    "remaining_material_in_bore_mm3": 0.0,
+    "other_parts_cut_by_hole_tool": [],
+    "inside_clear_path": {
+      "diameter_mm": 16.0,
+      "y_range_mm": [
+        35.0,
+        63.0
+      ],
+      "other_parts_obstructing_path": []
+    },
+    "assembly_bounding_box_unchanged": true,
+    "other_27_individual_STEP_STL_files_unchanged": true,
+    "note_ko": "다른 부품의 간섭 검사는 이 배선 구멍과 지정된 직선 진입 구역에 한정됩니다. 실제 케이블·커넥터·굴곡·고정부는 모델에 없으므로 적합성은 미검증입니다."
+  },
+  "assembly_preservation_checks": [
+    {
+      "file": "Classic_split_assembled.step",
+      "unchanged_leaf_shapes_checked": 27,
+      "leaf_labels_placements_colors_volumes_bounds_preserved": true
+    },
+    {
+      "file": "Classic_split_WITH_REFERENCES_DO_NOT_PRINT.step",
+      "unchanged_leaf_shapes_checked": 45,
+      "leaf_labels_placements_colors_volumes_bounds_preserved": true
+    }
+  ]
+}

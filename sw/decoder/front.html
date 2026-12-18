@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>그림 오르골 · 개발자 화면</title>
+<style>
+  :root { color-scheme: dark; --page:#0b0b0b; --card:#191919; --ink:#efefef; --ink2:#9c9c9c; --line:#303030; --blue:#338ced;
+          --good:#0aac23; --warn:#fbb315; --bad:#dc3c3d; }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:16px; background:var(--page); color:var(--ink); font:14px/1.45 system-ui,"Segoe UI",sans-serif; }
+  header { display:flex; flex-wrap:wrap; align-items:center; gap:16px; margin-bottom:12px; }
+  h1 { font-size:18px; margin:0; } h2 { font-size:13px; margin:0 0 8px; color:var(--ink2); font-weight:600; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:12px; min-width:0; }
+  .grid { display:grid; gap:12px; grid-template-columns:minmax(0,1fr) minmax(0,1.3fr); }
+  .wide { grid-column:1 / -1; }
+  @media (max-width:900px) { .grid { grid-template-columns:minmax(0,1fr); } }
+  #total { margin-left:auto; text-align:right; } #total b { font-size:32px; display:block; line-height:1.1; }
+  .badge { padding:3px 10px; border-radius:99px; border:1px solid var(--line); }
+  .badge.good { border-color:var(--good); } .badge.warn { border-color:var(--warn); } .badge.bad { border-color:var(--bad); }
+  img { max-width:100%; border-radius:4px; display:block; }
+  [hidden] { display:none !important; }  /* 위의 display:block 이 hidden 을 덮지 않게 */
+  #photo { max-height:300px; } #card { max-height:140px; } #cardH { margin-top:8px; }  /* 한 화면에 들어오게 */
+  #photoMeta { margin:4px 0; }
+  .muted { color:var(--ink2); }
+  button { font:inherit; padding:6px 14px; cursor:pointer; }
+  /* 단계 타임라인 */
+  .step { display:grid; grid-template-columns:130px minmax(0,1fr) 78px; gap:8px; align-items:center; padding:3px 0; }
+  .track { position:relative; height:14px; border-bottom:1px solid var(--line); }
+  .bar { position:absolute; top:1px; height:11px; border-radius:0 4px 4px 0; background:var(--blue); }
+  .running .bar { background:repeating-linear-gradient(45deg,var(--blue) 0 6px,#1757ac 6px 12px); animation:slide .6s linear infinite; }
+  @keyframes slide { to { background-position:17px 0; } }
+  .val { text-align:right; font-variant-numeric:tabular-nums; }
+  .step.running .name::after { content:" ◀"; color:var(--blue); }
+  /* AI 후보 */
+  #cands { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px; }
+  .cand { border:1px solid var(--line); border-radius:6px; padding:8px; text-align:center; min-height:58px; }
+  .cand.busy { border-style:dashed; border-color:var(--blue); animation:pulse .7s ease-in-out infinite alternate; }
+  .cand.best { border:2px solid var(--blue); background:#0f2a47; }
+  @keyframes pulse { to { opacity:.35; } }
+  progress { width:100%; height:10px; accent-color:var(--blue); }
+  /* 해독 결과 */
+  dl { display:grid; grid-template-columns:auto minmax(0,1fr); gap:2px 12px; margin:0 0 8px; } dt { color:var(--ink2); } dd { margin:0; }
+  #colors { display:grid; grid-template-columns:repeat(8,minmax(0,1fr)); gap:2px; max-width:360px; }
+  #colors i { aspect-ratio:1; border-radius:3px; border:1px solid var(--line); }
+  svg { width:100%; height:220px; display:block; }
+  audio { width:100%; margin-top:8px; }
+  table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; }
+  th,td { text-align:left; padding:4px 8px; border-bottom:1px solid var(--line); } th { color:var(--ink2); font-weight:600; }
+  pre { overflow:auto; max-height:300px; margin:8px 0 0; font-size:12px; }
+  @media (prefers-reduced-motion:reduce) { * { animation:none !important; } }
+</style>
+
+<header>
+  <h1>그림 오르골 · 개발자 화면</h1>
+  <span id="badge" class="badge" aria-live="polite">연결 중…</span>
+  <button id="unlock">🔈 소리 켜기 (처음 한 번)</button>
+  <div id="total"><span class="muted">버튼 → 재생</span><b id="totalV">—</b></div>
+</header>
+
+<div class="grid">
+  <section>
+    <h2>찍힌 사진</h2>
+    <p id="nophoto" class="muted">보드의 BOOT 버튼을 누르세요</p>
+    <img id="photo" alt="보드가 찍은 사진" hidden>
+    <p id="photoMeta" class="muted"></p>
+    <h2 id="cardH" hidden>해독기가 본 카드 (펴진 모습)</h2>
+    <img id="card" alt="펴진 카드" hidden>
+  </section>
+  <section>
+    <h2>파이프라인 타임라인</h2>
+    <div id="steps"></div>
+    <h2 style="margin-top:16px">AI 선율 생성 — 후보를 만들고 가장 좋은 것을 고름 (비용: 낮을수록 좋음)</h2>
+    <p id="aiNote" class="muted">대기</p>
+    <progress id="aiBar" max="8" value="0" aria-label="AI 후보 생성 진행률"></progress>
+    <div id="cands"></div>
+  </section>
+
+  <section class="wide">
+    <h2>주 선율 (피아노 롤) <span class="muted" id="rollInfo"></span></h2>
+    <svg id="roll" viewBox="0 0 1000 220" preserveAspectRatio="none" role="img" aria-label="생성된 선율"></svg>
+    <audio id="audio" controls></audio>
+  </section>
+
+  <section>
+    <h2>해독 결과</h2>
+    <dl id="result"></dl>
+    <h2>카드 색 칸 (8×4)</h2>
+    <div id="colors"></div>
+  </section>
+  <section>
+    <h2>요청 기록</h2>
+    <table><thead><tr><th>시각</th><th>결과</th><th>카드</th><th>서버</th><th>버튼→재생</th></tr></thead><tbody id="log"></tbody></table>
+    <details><summary>원본 JSON</summary><pre id="raw"></pre></details>
+  </section>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const STEPS = [['capture','촬영 (ESP)'], ['upload','Wi-Fi 업로드'], ['rectify','카드 펴기'], ['features','특징 추출'],
+               ['cache','같은 카드 찾기'], ['melody','선율 생성 (AI)'], ['render','장식 + WAV 합성'], ['play','응답 → 재생']];
+const COLOR = { red:'#d9453b', yellow:'#e9c62f', green:'#3f9e4d', blue:'#3a6fd0', purple:'#8a55c0', black:'#000', empty:'#e8e4da' };
+const STATUS = { working:['처리 중', 'warn'], ok:['성공', 'good'], nocard:['카드를 못 찾음', 'bad'], error:['해독기 오류', 'bad'] };
+const NAMES = ['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'];
+const noteName = p => NAMES[p % 12] + (Math.floor(p / 12) - 1);
+const sec = ms => (ms / 1000).toFixed(2) + '초';
+
+let S = null, offset = 0, first = true, awaiting = null, rollKey = '';
+const played = {};  // stamp -> 재생이 시작된 서버 시각
+const rows = {};    // stamp -> 기록 행
+
+const el = (tag, text, cls) => { const e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; };
+for (const [k, label] of STEPS) {
+  const row = el('div', null, 'step'); row.id = 's-' + k;
+  const track = el('div', null, 'track'); track.append(el('div', null, 'bar'));
+  row.append(el('span', label, 'name'), track, el('span', '—', 'val'));
+  $('steps').append(row);
+}
+
+// 브라우저는 한 번 클릭하기 전에는 자동 재생을 막음
+$('unlock').onclick = () => { $('unlock').hidden = true; if ($('audio').src && $('audio').paused) $('audio').play(); };
+$('audio').addEventListener('playing', () => {
+  if (awaiting) { played[awaiting] = Date.now() + offset; awaiting = null; updateRow(); }
+});
+
+// 서버 처리 완료까지의 시각
+const doneAt = d => d.received + (d.ms.upload || 0) + (d.ms.server || 0);
+
+function durations() {
+  const d = { ...S.ms };
+  const now = Date.now() + offset;
+  let running = null;
+  if (S.status === 'working') {
+    running = S.stage || null;
+    if (running && d[running] == null) d[running] = Math.max(0, now - S.stage_at);
+  } else if (S.status === 'ok' && !S.server_plays) {
+    if (played[S.stamp]) d.play = Math.max(0, played[S.stamp] - doneAt(S));
+    else if (awaiting === S.stamp) { running = 'play'; d.play = Math.max(0, now - doneAt(S)); }
+  }
+  return [d, running];
+}
+
+function totalMs() {
+  const capture = S.ms.capture || 0;
+  if (S.status === 'working') return capture + Date.now() + offset - S.received;
+  if (S.status !== 'ok') return null;
+  if (S.server_plays) return capture + (S.ms.upload || 0) + (S.ms.server || 0) + (S.ms.play || 0);
+  if (played[S.stamp]) return capture + played[S.stamp] - S.received;
+  return awaiting === S.stamp ? capture + Date.now() + offset - S.received : null;
+}
+
+function frame() {
+  if (S && S.stamp) {
+    const [d, running] = durations();
+    const scale = Math.max(2000, STEPS.reduce((a, [k]) => a + (d[k] || 0), 0));
+    let x = 0;
+    for (const [k] of STEPS) {
+      const row = $('s-' + k), bar = row.querySelector('.bar'), v = d[k];
+      row.classList.toggle('running', k === running);
+      bar.style.left = (x / scale * 100) + '%';
+      bar.style.width = v == null ? '0' : `max(2px, ${v / scale * 100}%)`;
+      row.querySelector('.val').textContent = v == null ? '—' : Math.round(v) + ' ms';
+      x += v || 0;
+    }
+    const t = totalMs();
+    $('totalV').textContent = t == null ? '—' : sec(t);
+    const beats = S.melody && S.skeleton ? S.melody.flat().reduce((a, n) => a + n[1], 0) : 0;
+    const head = $('playhead');
+    if (head && beats) {
+      const px = Math.min(1, $('audio').currentTime / (beats * 60 / S.skeleton.bpm)) * $('roll').viewBox.baseVal.width;
+      head.setAttribute('x1', px); head.setAttribute('x2', px);
+    }
+  }
+  requestAnimationFrame(frame);
+}
+
+function svg(tag, attrs, text) {
+  const e = document.createElementNS('http://www.w3.org/2000/svg', tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (text) e.textContent = text;
+  return e;
+}
+
+function drawRoll() {
+  const m = S.melody, sk = S.skeleton, ready = S.melody && S.skeleton && S.status !== 'nocard';
+  const key = ready ? S.stamp : '';
+  if (key === rollKey) return;
+  rollKey = key;
+  const roll = $('roll'); roll.replaceChildren(); $('rollInfo').textContent = '';
+  if (!ready) return;
+  const beats = m.flat().reduce((a, n) => a + n[1], 0), pitches = m.flat().map(n => n[0]).filter(p => p != null);
+  const lo = Math.min(...pitches) - 2, hi = Math.max(...pitches) + 2, h = 200 / (hi - lo + 1);
+  const W = roll.clientWidth || 1000;  // 화면 폭 그대로 그려야 글자가 안 늘어남
+  roll.setAttribute('viewBox', `0 0 ${W} 220`);
+  let t = 0;
+  m.forEach((bar, i) => {
+    const x = t / beats * W;
+    roll.append(svg('line', { x1:x, x2:x, y1:0, y2:220, stroke:'#303030', 'vector-effect':'non-scaling-stroke' }));
+    roll.append(svg('text', { x:x + 6, y:14, fill:'#9c9c9c', 'font-size':13 }, sk.chords[i]));
+    for (const [p, len] of bar) {
+      if (p != null) {
+        const r = svg('rect', { x:t / beats * W + 1, y:20 + (hi - p) * h, width:Math.max(2, len / beats * W - 2),
+                                height:Math.max(4, h - 1), rx:3, fill:'#338ced' });
+        r.append(svg('title', {}, `${noteName(p)} · ${(t * 60 / sk.bpm).toFixed(2)}초 · ${len.toFixed(2)}박`));
+        roll.append(r);
+      }
+      t += len;
+    }
+  });
+  roll.append(svg('line', { id:'playhead', x1:0, x2:0, y1:0, y2:220, stroke:'#efefef', 'stroke-width':2, 'vector-effect':'non-scaling-stroke' }));
+  $('rollInfo').textContent = `· ${noteName(Math.min(...pitches))}~${noteName(Math.max(...pitches))} · 음 ${pitches.length}개 · ${(beats * 60 / sk.bpm).toFixed(1)}초`;
+}
+
+function drawAI() {
+  const ai = S.ai, costs = ai ? ai.costs : [], total = ai ? ai.total : 8;
+  const busy = S.status === 'working' && S.stage === 'melody' && !S.cache_hit;
+  let note;
+  if (S.cache_hit) note = `캐시 적중 (${S.card_id || '전에 본 카드'}) — AI를 건너뛰고 저장된 곡 사용`;
+  else if (busy) note = `생성 중… 후보 ${costs.length} / ${total}`;
+  else if (S.source === 'fallback') note = 'AI 실패 → 규칙 선율(폴백) 사용';
+  else if (costs.length) note = `후보 ${costs.length}개 중 ★ 선택`;
+  else note = '대기';
+  $('aiNote').textContent = note;
+  $('aiBar').max = total; $('aiBar').value = costs.length;
+  const best = !busy && costs.length ? costs.indexOf(Math.min(...costs)) : -1;
+  $('cands').replaceChildren(...Array.from({ length: total }, (_, i) => {
+    const done = i < costs.length;
+    const c = el('div', null, 'cand' + (i === best ? ' best' : busy && i === costs.length ? ' busy' : ''));
+    c.append(el('div', `${i === best ? '★ ' : ''}후보 ${i + 1}`, 'muted'),
+             el('div', done ? costs[i].toFixed(1) : busy && i === costs.length ? '생성 중' : '—'));
+    return c;
+  }));
+}
+
+function drawResult() {
+  const sk = S.skeleton, f = S.features, list = [];
+  if (sk) list.push(['조성', `${sk.tonic} ${sk.mode === 'major' ? '장조 (밝음)' : '단조 (어두움)'}`], ['빠르기', `${sk.bpm} BPM · ${sk.meter}`],
+                    ['화음', sk.chords.join(' – ')], ['마디 높이', sk.height.join(' ')], ['마디 밀도', sk.density.join(' ')],
+                    ['밝음 / 활기', `${sk.valence?.toFixed(2)} / ${sk.arousal?.toFixed(2)}`]);
+  if (f) list.push(['명도 · 채도', `${f.bright.toFixed(2)} · ${f.sat.toFixed(2)}`], ['따뜻한 색 · 칠한 비율', `${f.warm.toFixed(2)} · ${f.ink.toFixed(2)}`],
+                   ['주된 색', `${f.dominant} (색 ${f.n_colors}개)`]);
+  if (S.card_id) list.push(['카드 ID', `${S.card_id} · ${S.cache_hit ? '전에 본 카드' : '새 카드'} · ${S.source}`]);
+  if (S.error) list.push(['오류', S.status === 'nocard' ? '검은 테두리와 흰 여백이 다 보이게 다시 찍으세요' : S.error]);
+  $('result').replaceChildren(...list.flatMap(([k, v]) => [el('dt', k), el('dd', v)]));
+  $('colors').replaceChildren(...(S.grid || []).flat().map(name => {
+    const i = el('i'); i.style.background = COLOR[name] || '#555'; i.title = name; return i;
+  }));
+}
+
+function updateRow() {
+  if (!S || !S.stamp || !rows[S.stamp]) return;
+  const t = S.status === 'ok' ? totalMs() : null;
+  const cells = [new Date(S.received).toLocaleTimeString('ko-KR', { hour12:false }), (STATUS[S.status] || ['?'])[0],
+                 S.card_id ? `${S.card_id}${S.cache_hit ? ' (캐시)' : ' (새)'}` : '—',
+                 S.ms.server != null ? S.ms.server + ' ms' : '…', t != null && S.status === 'ok' && !awaiting ? sec(t) : '—'];
+  rows[S.stamp].replaceChildren(...cells.map(c => el('td', c)));
+}
+
+function show(prev) {
+  const isNew = !prev || prev.stamp !== S.stamp;
+  const finished = S.status === 'ok' && (isNew || prev.status !== 'ok');
+  const [text, cls] = STATUS[S.status];
+  $('badge').textContent = text; $('badge').className = 'badge ' + cls;
+  if (isNew) {
+    $('audio').pause(); $('audio').removeAttribute('src'); $('audio').load(); awaiting = null;
+    $('photo').src = `/inbox/${S.stamp}.jpg`; $('photo').hidden = false; $('nophoto').hidden = true;
+    $('photoMeta').textContent = `${new Date(S.received).toLocaleTimeString('ko-KR')} · ${(S.bytes / 1024).toFixed(0)} KB · ${S.stamp}.jpg`;
+    $('card').hidden = $('cardH').hidden = true;
+    if (!first) { rows[S.stamp] = el('tr'); $('log').prepend(rows[S.stamp]); }
+  }
+  if (S.has_card && $('card').hidden) { $('card').src = `/inbox/${S.stamp}.card.jpg`; $('card').hidden = $('cardH').hidden = false; }
+  if (finished) {
+    $('audio').src = `/inbox/${S.stamp}.wav`;
+    if (!first && !S.server_plays) {  // 화면을 새로 열었을 때 지난 곡은 자동 재생 안 함
+      awaiting = S.stamp;
+      $('audio').play().catch(() => { awaiting = null; $('unlock').hidden = false; $('badge').textContent = '"소리 켜기"를 눌러주세요'; });
+    }
+  }
+  drawAI(); drawResult(); drawRoll(); updateRow();
+  $('raw').textContent = JSON.stringify(S, null, 1);
+}
+
+async function poll() {
+  let wait = 400;
+  try {
+    const d = await (await fetch('/latest', { cache:'no-store' })).json();
+    offset = d.now - Date.now();
+    if (d.stamp) {
+      const prev = S; S = d;
+      const changed = !prev || JSON.stringify({ ...prev, now:0 }) !== JSON.stringify({ ...d, now:0 });
+      if (changed) show(prev);
+      if (d.status === 'working') wait = 100;
+    } else {
+      $('badge').textContent = '대기 중'; $('badge').className = 'badge good';
+    }
+    first = false;
+  } catch (e) {
+    $('badge').textContent = '서버 연결 끊김'; $('badge').className = 'badge bad';
+  }
+  setTimeout(poll, wait);
+}
+poll();
+requestAnimationFrame(frame);
+</script>
+</html>

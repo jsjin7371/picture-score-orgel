@@ -1,0 +1,46 @@
+{
+  "part": "P02_BODY_BL",
+  "hole": {
+    "minimum_clear_diameter_mm": 16.0,
+    "mouth_diameter_mm": 17.2,
+    "chamfer_mm": 0.6,
+    "chamfer_angle_degrees": 45,
+    "center_at_outer_face_assembly_mm": [
+      -48.0,
+      60.0,
+      55.0
+    ],
+    "axis_assembly": [
+      0,
+      1,
+      0
+    ],
+    "wall_inner_outer_y_mm": [
+      57.6,
+      60.0
+    ],
+    "center_at_outer_face_print_mm": [
+      27.0,
+      78.0,
+      24.8
+    ]
+  },
+  "old_volume_mm3": 31170.765465436467,
+  "new_volume_mm3": 30669.668870818306,
+  "removed_volume_mm3": 501.09659461816045,
+  "analytical_expected_removed_volume_mm3": 501.0965946181861,
+  "material_added_mm3": 0.0,
+  "remaining_material_in_bore_mm3": 0.0,
+  "other_parts_cut_by_hole_tool": [],
+  "inside_clear_path": {
+    "diameter_mm": 16.0,
+    "y_range_mm": [
+      35.0,
+      63.0
+    ],
+    "other_parts_obstructing_path": []
+  },
+  "assembly_bounding_box_unchanged": true,
+  "other_27_individual_STEP_STL_files_unchanged": true,
+  "note_ko": "다른 부품의 간섭 검사는 이 배선 구멍과 지정된 직선 진입 구역에 한정됩니다. 실제 케이블·커넥터·굴곡·고정부는 모델에 없으므로 적합성은 미검증입니다."
+}

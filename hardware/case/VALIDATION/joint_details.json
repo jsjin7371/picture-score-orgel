@@ -1,0 +1,767 @@
+[
+  {
+    "from": "P01_FL",
+    "to": "P01_FR",
+    "label": "바닥 X 이음",
+    "tongue_bbox": [
+      0,
+      -47,
+      0,
+      4,
+      -35,
+      1.5
+    ],
+    "nominal_tongue_volume_mm3": 72.0,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P01_FL",
+    "to": "P01_FR",
+    "label": "바닥 X 이음",
+    "tongue_bbox": [
+      0,
+      -31,
+      0,
+      4,
+      -19,
+      1.5
+    ],
+    "nominal_tongue_volume_mm3": 72.0,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P01_BL",
+    "to": "P01_BR",
+    "label": "바닥 X 이음",
+    "tongue_bbox": [
+      0,
+      2,
+      0,
+      4,
+      14,
+      1.5
+    ],
+    "nominal_tongue_volume_mm3": 72.0,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P01_BL",
+    "to": "P01_BR",
+    "label": "바닥 X 이음",
+    "tongue_bbox": [
+      0,
+      34,
+      0,
+      4,
+      46,
+      1.5
+    ],
+    "nominal_tongue_volume_mm3": 72.0,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P01_BL",
+    "to": "P01_BR",
+    "label": "뒷벽 X 이음",
+    "tongue_bbox": [
+      0,
+      57.6,
+      23,
+      4,
+      58.8,
+      29
+    ],
+    "nominal_tongue_volume_mm3": 28.799999999999898,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P01_FL",
+    "to": "P01_BL",
+    "label": "바닥 Y 이음",
+    "tongue_bbox": [
+      -40,
+      -18,
+      0,
+      -28,
+      -14,
+      1.5
+    ],
+    "nominal_tongue_volume_mm3": 72.0,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P01_FL",
+    "to": "P01_BL",
+    "label": "바닥 Y 이음",
+    "tongue_bbox": [
+      -20,
+      -18,
+      0,
+      -8,
+      -14,
+      1.5
+    ],
+    "nominal_tongue_volume_mm3": 72.0,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P01_FL",
+    "to": "P01_BL",
+    "label": "옆벽 Y 이음",
+    "tongue_bbox": [
+      -73.8,
+      -18,
+      7,
+      -72.6,
+      -14,
+      20
+    ],
+    "nominal_tongue_volume_mm3": 62.400000000000134,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P01_FR",
+    "to": "P01_BR",
+    "label": "바닥 Y 이음",
+    "tongue_bbox": [
+      8,
+      -18,
+      0,
+      20,
+      -14,
+      1.5
+    ],
+    "nominal_tongue_volume_mm3": 72.0,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P01_FR",
+    "to": "P01_BR",
+    "label": "바닥 Y 이음",
+    "tongue_bbox": [
+      28,
+      -18,
+      0,
+      40,
+      -14,
+      1.5
+    ],
+    "nominal_tongue_volume_mm3": 72.0,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P01_FR",
+    "to": "P01_BR",
+    "label": "옆벽 Y 이음",
+    "tongue_bbox": [
+      72.6,
+      -18,
+      7,
+      73.8,
+      -14,
+      20
+    ],
+    "nominal_tongue_volume_mm3": 62.400000000000134,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_BODY_FL",
+    "to": "P02_BODY_FR",
+    "label": "몸통 X 이음",
+    "tongue_bbox": [
+      0,
+      -58.8,
+      51,
+      4,
+      -57.6,
+      63
+    ],
+    "nominal_tongue_volume_mm3": 57.599999999999795,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_BODY_FL",
+    "to": "P02_BODY_FR",
+    "label": "몸통 X 이음",
+    "tongue_bbox": [
+      0,
+      -58.8,
+      83,
+      4,
+      -57.6,
+      95
+    ],
+    "nominal_tongue_volume_mm3": 57.599999999999795,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_BODY_BL",
+    "to": "P02_BODY_BR",
+    "label": "몸통 X 이음",
+    "tongue_bbox": [
+      0,
+      57.6,
+      49,
+      4,
+      58.8,
+      61
+    ],
+    "nominal_tongue_volume_mm3": 57.599999999999795,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_BODY_BL",
+    "to": "P02_BODY_BR",
+    "label": "몸통 X 이음",
+    "tongue_bbox": [
+      0,
+      57.6,
+      93,
+      4,
+      58.8,
+      105
+    ],
+    "nominal_tongue_volume_mm3": 57.599999999999795,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_BODY_FL",
+    "to": "P02_BODY_BL",
+    "label": "몸통 Y 이음",
+    "tongue_bbox": [
+      -73.8,
+      -18,
+      51,
+      -72.6,
+      -14,
+      63
+    ],
+    "nominal_tongue_volume_mm3": 57.600000000000136,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_BODY_FL",
+    "to": "P02_BODY_BL",
+    "label": "몸통 Y 이음",
+    "tongue_bbox": [
+      -73.8,
+      -18,
+      89,
+      -72.6,
+      -14,
+      101
+    ],
+    "nominal_tongue_volume_mm3": 57.600000000000136,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_BODY_FR",
+    "to": "P02_BODY_BR",
+    "label": "몸통 Y 이음",
+    "tongue_bbox": [
+      72.6,
+      -18,
+      51,
+      73.8,
+      -14,
+      63
+    ],
+    "nominal_tongue_volume_mm3": 57.600000000000136,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_BODY_FR",
+    "to": "P02_BODY_BR",
+    "label": "몸통 Y 이음",
+    "tongue_bbox": [
+      72.6,
+      -18,
+      89,
+      73.8,
+      -14,
+      101
+    ],
+    "nominal_tongue_volume_mm3": 57.600000000000136,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_CAP_FL",
+    "to": "P02_CAP_FR",
+    "label": "뚜껑 안쪽 X 이음",
+    "tongue_bbox": [
+      0,
+      -44,
+      147.6,
+      4,
+      -32,
+      148.8
+    ],
+    "nominal_tongue_volume_mm3": 57.60000000000082,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_CAP_FL",
+    "to": "P02_CAP_FR",
+    "label": "뚜껑 안쪽 X 이음",
+    "tongue_bbox": [
+      0,
+      -6,
+      147.6,
+      4,
+      6,
+      148.8
+    ],
+    "nominal_tongue_volume_mm3": 57.60000000000082,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_CAP_FL",
+    "to": "P02_CAP_FR",
+    "label": "뚜껑 벽 X 이음",
+    "tongue_bbox": [
+      0,
+      -58.8,
+      125,
+      4,
+      -57.6,
+      139
+    ],
+    "nominal_tongue_volume_mm3": 67.19999999999976,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_CAP_BL",
+    "to": "P02_CAP_BR",
+    "label": "뚜껑 안쪽 X 이음",
+    "tongue_bbox": [
+      0,
+      39,
+      147.6,
+      4,
+      51,
+      148.8
+    ],
+    "nominal_tongue_volume_mm3": 57.60000000000082,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_CAP_BL",
+    "to": "P02_CAP_BR",
+    "label": "뚜껑 벽 X 이음",
+    "tongue_bbox": [
+      0,
+      57.6,
+      125,
+      4,
+      58.8,
+      139
+    ],
+    "nominal_tongue_volume_mm3": 67.19999999999976,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_CAP_FL",
+    "to": "P02_CAP_BL",
+    "label": "뚜껑 안쪽 Y 이음",
+    "tongue_bbox": [
+      -57,
+      28,
+      147.6,
+      -45,
+      32,
+      148.8
+    ],
+    "nominal_tongue_volume_mm3": 57.60000000000082,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_CAP_FL",
+    "to": "P02_CAP_BL",
+    "label": "뚜껑 안쪽 Y 이음",
+    "tongue_bbox": [
+      -25,
+      28,
+      147.6,
+      -13,
+      32,
+      148.8
+    ],
+    "nominal_tongue_volume_mm3": 57.60000000000082,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_CAP_FL",
+    "to": "P02_CAP_BL",
+    "label": "뚜껑 벽 Y 이음",
+    "tongue_bbox": [
+      -73.8,
+      28,
+      126,
+      -72.6,
+      32,
+      138
+    ],
+    "nominal_tongue_volume_mm3": 57.600000000000136,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_CAP_FR",
+    "to": "P02_CAP_BR",
+    "label": "뚜껑 안쪽 Y 이음",
+    "tongue_bbox": [
+      13,
+      28,
+      147.6,
+      25,
+      32,
+      148.8
+    ],
+    "nominal_tongue_volume_mm3": 57.60000000000082,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_CAP_FR",
+    "to": "P02_CAP_BR",
+    "label": "뚜껑 안쪽 Y 이음",
+    "tongue_bbox": [
+      45,
+      28,
+      147.6,
+      57,
+      32,
+      148.8
+    ],
+    "nominal_tongue_volume_mm3": 57.60000000000082,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_CAP_FR",
+    "to": "P02_CAP_BR",
+    "label": "뚜껑 벽 Y 이음",
+    "tongue_bbox": [
+      72.6,
+      28,
+      126,
+      73.8,
+      32,
+      138
+    ],
+    "nominal_tongue_volume_mm3": 57.600000000000136,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_BODY_FL",
+    "to": "P02_CAP_FL",
+    "label": "몸통-뚜껑 수평 이음",
+    "tongue_bbox": [
+      -54,
+      -58.8,
+      114,
+      -42,
+      -57.6,
+      118
+    ],
+    "nominal_tongue_volume_mm3": 57.599999999999795,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_BODY_FL",
+    "to": "P02_CAP_FL",
+    "label": "몸통-뚜껑 수평 이음",
+    "tongue_bbox": [
+      -24,
+      -58.8,
+      114,
+      -12,
+      -57.6,
+      118
+    ],
+    "nominal_tongue_volume_mm3": 57.599999999999795,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_BODY_FR",
+    "to": "P02_CAP_FR",
+    "label": "몸통-뚜껑 수평 이음",
+    "tongue_bbox": [
+      12,
+      -58.8,
+      114,
+      24,
+      -57.6,
+      118
+    ],
+    "nominal_tongue_volume_mm3": 57.599999999999795,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_BODY_FR",
+    "to": "P02_CAP_FR",
+    "label": "몸통-뚜껑 수평 이음",
+    "tongue_bbox": [
+      42,
+      -58.8,
+      114,
+      54,
+      -57.6,
+      118
+    ],
+    "nominal_tongue_volume_mm3": 57.599999999999795,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_BODY_BL",
+    "to": "P02_CAP_BL",
+    "label": "몸통-뚜껑 수평 이음",
+    "tongue_bbox": [
+      -54,
+      57.6,
+      114,
+      -42,
+      58.8,
+      118
+    ],
+    "nominal_tongue_volume_mm3": 57.599999999999795,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_BODY_BL",
+    "to": "P02_CAP_BL",
+    "label": "몸통-뚜껑 수평 이음",
+    "tongue_bbox": [
+      -24,
+      57.6,
+      114,
+      -12,
+      58.8,
+      118
+    ],
+    "nominal_tongue_volume_mm3": 57.599999999999795,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_BODY_BR",
+    "to": "P02_CAP_BR",
+    "label": "몸통-뚜껑 수평 이음",
+    "tongue_bbox": [
+      12,
+      57.6,
+      114,
+      24,
+      58.8,
+      118
+    ],
+    "nominal_tongue_volume_mm3": 57.599999999999795,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_BODY_BR",
+    "to": "P02_CAP_BR",
+    "label": "몸통-뚜껑 수평 이음",
+    "tongue_bbox": [
+      42,
+      57.6,
+      114,
+      54,
+      58.8,
+      118
+    ],
+    "nominal_tongue_volume_mm3": 57.599999999999795,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_BODY_FL",
+    "to": "P02_CAP_FL",
+    "label": "몸통-뚜껑 옆벽 수평 이음",
+    "tongue_bbox": [
+      -73.8,
+      -44,
+      114,
+      -72.6,
+      -32,
+      118
+    ],
+    "nominal_tongue_volume_mm3": 57.600000000000136,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_BODY_BL",
+    "to": "P02_CAP_FL",
+    "label": "몸통-뚜껑 옆벽 수평 이음",
+    "tongue_bbox": [
+      -73.8,
+      -2,
+      114,
+      -72.6,
+      10,
+      118
+    ],
+    "nominal_tongue_volume_mm3": 57.600000000000136,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_BODY_BL",
+    "to": "P02_CAP_BL",
+    "label": "몸통-뚜껑 옆벽 수평 이음",
+    "tongue_bbox": [
+      -73.8,
+      38,
+      114,
+      -72.6,
+      46,
+      118
+    ],
+    "nominal_tongue_volume_mm3": 38.400000000000084,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_BODY_FR",
+    "to": "P02_CAP_FR",
+    "label": "몸통-뚜껑 옆벽 수평 이음",
+    "tongue_bbox": [
+      72.6,
+      -44,
+      114,
+      73.8,
+      -32,
+      118
+    ],
+    "nominal_tongue_volume_mm3": 57.600000000000136,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_BODY_BR",
+    "to": "P02_CAP_FR",
+    "label": "몸통-뚜껑 옆벽 수평 이음",
+    "tongue_bbox": [
+      72.6,
+      -2,
+      114,
+      73.8,
+      10,
+      118
+    ],
+    "nominal_tongue_volume_mm3": 57.600000000000136,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P02_BODY_BR",
+    "to": "P02_CAP_BR",
+    "label": "몸통-뚜껑 옆벽 수평 이음",
+    "tongue_bbox": [
+      72.6,
+      38,
+      114,
+      73.8,
+      46,
+      118
+    ],
+    "nominal_tongue_volume_mm3": 38.400000000000084,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P03_TRAY_L",
+    "to": "P03_TRAY_R",
+    "label": "서랍 바닥 이음",
+    "tongue_bbox": [
+      0,
+      -45,
+      10.3,
+      4,
+      -33,
+      11.8
+    ],
+    "nominal_tongue_volume_mm3": 72.0,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P03_TRAY_L",
+    "to": "P03_TRAY_R",
+    "label": "서랍 바닥 이음",
+    "tongue_bbox": [
+      0,
+      -20,
+      10.3,
+      4,
+      -8,
+      11.8
+    ],
+    "nominal_tongue_volume_mm3": 72.0,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P03_TRAY_L",
+    "to": "P03_TRAY_R",
+    "label": "서랍 바닥 이음",
+    "tongue_bbox": [
+      0,
+      8,
+      10.3,
+      4,
+      20,
+      11.8
+    ],
+    "nominal_tongue_volume_mm3": 72.0,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P03_FACE",
+    "to": "P03_TRAY_L",
+    "label": "서랍 전면판 이음",
+    "tongue_bbox": [
+      -41,
+      -60.3,
+      12.2,
+      -29,
+      -56.3,
+      15.2
+    ],
+    "nominal_tongue_volume_mm3": 144.0,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P03_FACE",
+    "to": "P03_TRAY_R",
+    "label": "서랍 전면판 이음",
+    "tongue_bbox": [
+      29,
+      -60.3,
+      12.2,
+      41,
+      -56.3,
+      15.2
+    ],
+    "nominal_tongue_volume_mm3": 144.0,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P09_BRIDGE_L",
+    "to": "P09_BRIDGE_R",
+    "label": "카메라 지지대 이음",
+    "tongue_bbox": [
+      -26,
+      -24,
+      116.6,
+      -22,
+      -14,
+      117.8
+    ],
+    "nominal_tongue_volume_mm3": 42.89925684204335,
+    "clearance_per_side_mm": 0.18
+  },
+  {
+    "from": "P09_BRIDGE_L",
+    "to": "P09_BRIDGE_R",
+    "label": "카메라 지지대 이음",
+    "tongue_bbox": [
+      -26,
+      -8,
+      116.6,
+      -22,
+      2,
+      117.8
+    ],
+    "nominal_tongue_volume_mm3": 48.000000000000114,
+    "clearance_per_side_mm": 0.18
+  }
+]

@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="286" viewBox="0 0 1560 286">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#0F2A5C"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#94A3B8"/>
+    </marker>
+    <marker id="arr-fail" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <rect width="1560" height="286" fill="#FFFFFF"/>
+
+  <!-- Left Container: 오르골 장치 -->
+  <rect x="6" y="6" width="404" height="274" rx="10" fill="#F1F5FB" stroke="#0F2A5C" stroke-width="2.4"/>
+  <path d="M 6 16 Q 6 6 16 6 L 400 6 Q 410 6 410 16 L 410 48 L 6 48 Z" fill="#0F2A5C"/>
+  <text x="22" y="34" font-family="Pretendard" font-size="21" font-weight="800" fill="#FFFFFF">오르골 장치</text>
+  <text x="394" y="34" text-anchor="end" font-family="Pretendard" font-size="16" font-weight="600" fill="#BFDBFE">ESP32-S3</text>
+
+  <!-- Right Container: 노트북 해독기 -->
+  <rect x="572" y="6" width="982" height="274" rx="10" fill="#F1F5FB" stroke="#0F2A5C" stroke-width="2.4"/>
+  <path d="M 572 16 Q 572 6 582 6 L 1544 6 Q 1554 6 1554 16 L 1554 48 L 572 48 Z" fill="#0F2A5C"/>
+  <text x="588" y="34" font-family="Pretendard" font-size="21" font-weight="800" fill="#FFFFFF">노트북 해독기</text>
+  <text x="1538" y="34" text-anchor="end" font-family="Pretendard" font-size="16" font-weight="600" fill="#BFDBFE">GPU 없이 CPU 작곡</text>
+
+  <!-- Device Top Row: 버튼 -> 촬영 -->
+  <rect x="22" y="64" width="150" height="72" rx="8" fill="#FFFFFF" stroke="#0F2A5C" stroke-width="2"/>
+  <text x="97" y="96" text-anchor="middle" font-family="Pretendard" font-size="20" font-weight="800" fill="#0F2A5C">버튼 누름</text>
+  <text x="97" y="122" text-anchor="middle" font-family="Pretendard" font-size="16" font-weight="500" fill="#475569">카드 투입 후</text>
+
+  <line x1="172" y1="100" x2="208" y2="100" stroke="#0F2A5C" stroke-width="2.6" marker-end="url(#arr-navy)"/>
+
+  <rect x="214" y="64" width="180" height="72" rx="8" fill="#FFFFFF" stroke="#0F2A5C" stroke-width="2"/>
+  <text x="304" y="96" text-anchor="middle" font-family="Pretendard" font-size="20" font-weight="800" fill="#0F2A5C">조명·촬영</text>
+  <text x="304" y="122" text-anchor="middle" font-family="Pretendard" font-size="16" font-weight="500" fill="#475569">백색 LED + 카메라</text>
+
+  <!-- Device Middle: 상태 LED -->
+  <rect x="22" y="150" width="372" height="36" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.6"/>
+  <text x="208" y="174" text-anchor="middle" font-family="Pretendard" font-size="16" font-weight="600" fill="#1E293B">상태 LED · 대기 / 변환 중 / 재생 / 실패: 3번 깜빡</text>
+
+  <!-- Device Bottom Row: 스피커 <- 앰프 -->
+  <rect x="22" y="200" width="150" height="66" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.2"/>
+  <text x="97" y="230" text-anchor="middle" font-family="Pretendard" font-size="20" font-weight="800" fill="#0F2A5C">스피커</text>
+  <text x="97" y="254" text-anchor="middle" font-family="Pretendard" font-size="16" font-weight="600" fill="#2563EB">오르골 곡 재생</text>
+
+  <line x1="214" y1="233" x2="178" y2="233" stroke="#2563EB" stroke-width="2.8" marker-end="url(#arr-blue)"/>
+
+  <rect x="214" y="200" width="180" height="66" rx="8" fill="#FFFFFF" stroke="#0F2A5C" stroke-width="2"/>
+  <text x="304" y="230" text-anchor="middle" font-family="Pretendard" font-size="20" font-weight="800" fill="#0F2A5C">디지털 앰프</text>
+  <text x="304" y="254" text-anchor="middle" font-family="Pretendard" font-size="16" font-weight="500" fill="#475569">32비트 신호 구동</text>
+
+  <!-- Wi-Fi Bridge -->
+  <line x1="394" y1="100" x2="578" y2="100" stroke="#0F2A5C" stroke-width="3" marker-end="url(#arr-navy)"/>
+  <text x="491" y="88" text-anchor="middle" font-family="Pretendard" font-size="18" font-weight="800" fill="#0F2A5C">촬영 사진 전송</text>
+  <text x="491" y="123" text-anchor="middle" font-family="Pretendard" font-size="16" font-weight="600" fill="#475569">Wi-Fi</text>
+
+  <rect x="438" y="142" width="106" height="46" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <text x="491" y="172" text-anchor="middle" font-family="Pretendard" font-size="18" font-weight="800" fill="#2563EB">Wi-Fi</text>
+
+  <!-- Laptop Pipeline -->
+  <!-- Step 1: 카드 검출·펴기 -->
+  <rect x="580" y="58" width="164" height="84" rx="8" fill="#FFFFFF" stroke="#0F2A5C" stroke-width="2"/>
+  <text x="662" y="84" text-anchor="middle" font-family="Pretendard" font-size="20" font-weight="800" fill="#0F2A5C">카드 검출·펴기</text>
+  <text x="662" y="108" text-anchor="middle" font-family="Pretendard" font-size="16" font-weight="500" fill="#475569">테두리 4꼭짓점 검출</text>
+  <text x="662" y="130" text-anchor="middle" font-family="Pretendard" font-size="16" font-weight="500" fill="#475569">→ 회전·기울기 보정</text>
+
+  <line x1="744" y1="100" x2="772" y2="100" stroke="#0F2A5C" stroke-width="2.6" marker-end="url(#arr-navy)"/>
+
+  <!-- 카드 판별 실패: 테두리 없음 -> 422 -> 상태 LED (Wi-Fi 상자 아래로 우회) -->
+  <path d="M 662 142 L 662 204 L 428 204 L 428 174 L 397 174" fill="none" stroke="#64748B" stroke-width="2.4" stroke-dasharray="7,4" marker-end="url(#arr-fail)"/>
+  <text x="674" y="172" font-family="Pretendard" font-size="16" font-weight="700" fill="#475569">카드 없음 → 실패 응답(422)</text>
+
+  <!-- Step 2: 그림 읽기 -->
+  <rect x="778" y="58" width="138" height="84" rx="8" fill="#FFFFFF" stroke="#0F2A5C" stroke-width="2"/>
+  <text x="847" y="96" text-anchor="middle" font-family="Pretendard" font-size="20" font-weight="800" fill="#0F2A5C">그림 읽기</text>
+  <text x="847" y="122" text-anchor="middle" font-family="Pretendard" font-size="16" font-weight="500" fill="#475569">밝기·색·위치</text>
+
+  <line x1="916" y1="100" x2="944" y2="100" stroke="#0F2A5C" stroke-width="2.6" marker-end="url(#arr-navy)"/>
+
+  <!-- Step 3: 저장 카드 조회 -->
+  <rect x="950" y="58" width="142" height="84" rx="8" fill="#FFFFFF" stroke="#0F2A5C" stroke-width="2"/>
+  <text x="1021" y="84" text-anchor="middle" font-family="Pretendard" font-size="20" font-weight="800" fill="#0F2A5C">저장 카드 조회</text>
+  <text x="1021" y="108" text-anchor="middle" font-family="Pretendard" font-size="16" font-weight="500" fill="#475569">썸네일 비교</text>
+  <text x="1021" y="130" text-anchor="middle" font-family="Pretendard" font-size="16" font-weight="500" fill="#475569">→ 저장곡 찾기</text>
+
+  <!-- Branch A (Top): 같은 카드 -> 저장된 곡 -->
+  <path d="M 1092 84 L 1126 84 L 1126 84 L 1152 84" fill="none" stroke="#2563EB" stroke-width="2.6" marker-end="url(#arr-blue)"/>
+  <text x="1122" y="74" text-anchor="middle" font-family="Pretendard" font-size="15" font-weight="800" fill="#2563EB">저장됨</text>
+
+  <rect x="1158" y="58" width="218" height="58" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.2"/>
+  <text x="1267" y="84" text-anchor="middle" font-family="Pretendard" font-size="19" font-weight="800" fill="#0F2A5C">저장곡 바로 사용</text>
+  <text x="1267" y="106" text-anchor="middle" font-family="Pretendard" font-size="16" font-weight="700" fill="#2563EB">AI 생략 · 노트북 처리 0.34초</text>
+
+  <!-- Branch B (Bottom): 새 카드 -> 규칙 틀 -> AI 작곡 -->
+  <path d="M 1021 142 L 1021 178 L 1098 178" fill="none" stroke="#0F2A5C" stroke-width="2.6" marker-end="url(#arr-navy)"/>
+  <text x="984" y="166" text-anchor="middle" font-family="Pretendard" font-size="15" font-weight="800" fill="#0F2A5C">새 카드</text>
+
+  <rect x="1104" y="144" width="104" height="68" rx="8" fill="#FFFFFF" stroke="#0F2A5C" stroke-width="2"/>
+  <text x="1156" y="173" text-anchor="middle" font-family="Pretendard" font-size="19" font-weight="800" fill="#0F2A5C">규칙 틀</text>
+  <text x="1156" y="198" text-anchor="middle" font-family="Pretendard" font-size="16" font-weight="500" fill="#475569">조성·빠르기</text>
+
+  <line x1="1208" y1="178" x2="1236" y2="178" stroke="#0F2A5C" stroke-width="2.6" marker-end="url(#arr-navy)"/>
+
+  <rect x="1242" y="144" width="134" height="68" rx="8" fill="#2563EB" stroke="#0F2A5C" stroke-width="2.2"/>
+  <text x="1309" y="173" text-anchor="middle" font-family="Pretendard" font-size="20" font-weight="800" fill="#FFFFFF">AI 멜로디</text>
+  <text x="1309" y="198" text-anchor="middle" font-family="Pretendard" font-size="16" font-weight="600" fill="#DBEAFE">2.09초 (중앙값)</text>
+
+  <!-- Merge into 음 합성 -->
+  <path d="M 1376 87 L 1398 87 L 1398 118 L 1412 118" fill="none" stroke="#2563EB" stroke-width="2.6" marker-end="url(#arr-blue)"/>
+  <path d="M 1376 178 L 1398 178 L 1398 148 L 1412 148" fill="none" stroke="#0F2A5C" stroke-width="2.6" marker-end="url(#arr-navy)"/>
+
+  <rect x="1418" y="90" width="122" height="86" rx="8" fill="#FFFFFF" stroke="#0F2A5C" stroke-width="2.2"/>
+  <text x="1479" y="128" text-anchor="middle" font-family="Pretendard" font-size="20" font-weight="800" fill="#0F2A5C">오르골 음</text>
+  <text x="1479" y="156" text-anchor="middle" font-family="Pretendard" font-size="17" font-weight="600" fill="#475569">합성</text>
+
+  <!-- Return Path: 음 합성 -> 앰프 -->
+  <path d="M 1479 176 L 1479 233 L 400 233" fill="none" stroke="#2563EB" stroke-width="3.2" marker-end="url(#arr-blue)"/>
+  <rect x="760" y="216" width="380" height="32" rx="6" fill="#F1F5FB"/>
+  <text x="950" y="239" text-anchor="middle" font-family="Pretendard" font-size="18" font-weight="800" fill="#2563EB">완성된 오르골 음원 반환 (Wi-Fi)</text>
+
+  <!-- Legend inside bottom-left of Laptop box -->
+  <line x1="592" y1="258" x2="626" y2="258" stroke="#0F2A5C" stroke-width="2.8" marker-end="url(#arr-navy)"/>
+  <text x="634" y="264" font-family="Pretendard" font-size="15" font-weight="600" fill="#1E293B">새 카드 작곡</text>
+  <line x1="744" y1="258" x2="778" y2="258" stroke="#2563EB" stroke-width="2.8" marker-end="url(#arr-blue)"/>
+  <text x="786" y="264" font-family="Pretendard" font-size="15" font-weight="600" fill="#1E293B">저장곡·음원 반환</text>
+  <rect x="922" y="248" width="18" height="18" rx="4" fill="#2563EB" stroke="#0F2A5C" stroke-width="1.4"/>
+  <text x="948" y="264" font-family="Pretendard" font-size="15" font-weight="700" fill="#0F2A5C">경량 AI 핵심 (326만 파라미터)</text>
+  <line x1="1190" y1="258" x2="1230" y2="258" stroke="#64748B" stroke-width="2.4" stroke-dasharray="7,4" marker-end="url(#arr-fail)"/>
+  <text x="1238" y="264" font-family="Pretendard" font-size="15" font-weight="600" fill="#1E293B">카드 판별 실패 경로</text>
+</svg>
