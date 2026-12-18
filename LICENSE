@@ -19,8 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-Exception: the trained model weights (sw/decoder/model/melody.pt) were trained
-on the DCML Distant Listening Corpus (CC BY-NC-SA 4.0) and are distributed
-under CC BY-NC-SA 4.0, not MIT.
