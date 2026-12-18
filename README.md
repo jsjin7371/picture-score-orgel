@@ -31,10 +31,13 @@
 4. **AI 선율** (`sw/decoder/ai.py`): 규칙이 정한 조건으로 작은 GPT(13.0MB)가 후보 8곡을 만들고, 조성 점수(Krumhansl & Kessler 1982)가 가장 높은 곡을 고릅니다.
 5. **재생**: 만든 곡을 WAV로 장치에 돌려보내 스피커로 틉니다. 같은 카드는 캐시에서 바로 꺼냅니다.
 
+단계별 처리, 규칙 수치, 모델 구조와 학습, 펌웨어는 [`sw/README.md`](sw/README.md)에 자세히 정리했습니다.
+
 ## 폴더
 
 | 폴더 | 내용 |
 |---|---|
+| `sw/` | 소프트웨어 설명 [`sw/README.md`](sw/README.md) |
 | `sw/decoder/` | 해독기 (Python). `server.py` 서버, `card.py` 카드 인식, `music.py` 규칙·합성, `ai.py` 선율 모델, `train.py` 학습 |
 | `sw/firmware/` | 장치 펌웨어 (PlatformIO, Arduino). `src/secrets.example.h`를 `secrets.h`로 복사해 Wi-Fi·서버 주소를 채우세요 |
 | `hardware/case/` | 케이스 STEP·STL. 100mm 출력판에 맞게 28조각으로 나눔 (`README_KO.txt`) |
@@ -54,7 +57,7 @@ python server.py PHOTO.jpg out.wav   # 사진 한 장 → 곡
 
 학습 데이터는 저장소에 없습니다. `prep_classical.py`가 DCML Distant Listening Corpus를 내려받아 씁니다.
 
-## 팀 (금678 G조)
+## 팀
 
 2026-2학기 창의공학설계 수업의 6인 팀 작품입니다.
 
