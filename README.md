@@ -69,7 +69,8 @@ python server.py PHOTO.jpg out.wav   # 사진 한 장 → 곡
 
 굵게 표시한 세 명이 이 저장소의 결과물을 주로 만들었습니다.
 
-## 라이선스 참고
+## 라이선스
 
-- 선율 모델(`sw/decoder/model/melody.pt`)은 [DCML Distant Listening Corpus](https://github.com/DCMLab/distant_listening_corpus) (CC BY-NC-SA 4.0)로 학습했으므로 비상업적 용도로만 쓸 수 있습니다. 이전 버전은 folk-rnn 데이터(MIT)로 학습했습니다.
+- 코드·설계 파일·문서: [MIT](LICENSE)
+- 선율 모델(`sw/decoder/model/melody.pt`)은 [DCML Distant Listening Corpus](https://github.com/DCMLab/distant_listening_corpus) (CC BY-NC-SA 4.0)로 학습했으므로 MIT가 아닌 CC BY-NC-SA 4.0을 따르며, 비상업적 용도로만 쓸 수 있습니다. 이전 버전은 folk-rnn 데이터(MIT)로 학습했습니다.
 - 시험에 쓴 명화 이미지는 저장소에 넣지 않았습니다.
